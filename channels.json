@@ -1,0 +1,1262 @@
+{
+ "updated": "2026-12-10T09:55:53.982Z",
+ "source": "https://iptv-org.github.io/iptv/countries/id.m3u",
+ "total": 177,
+ "alive": 104,
+ "playable": 68,
+ "channels": [
+  {
+   "name": "Ahsan TV",
+   "id": "AhsanTV.id@SD",
+   "logo": "https://i.imgur.com/dZdUbYd.png",
+   "groups": [
+    "Religious"
+   ],
+   "url": "https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Al Wafa Tarim (720p)",
+   "id": "AlWafaTarim.id@SD",
+   "logo": "https://i.ibb.co/3yfMjmf/logo-3.png",
+   "groups": [
+    "Religious"
+   ],
+   "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Al-Iman TV (Indonesia) (720p)",
+   "id": "AlImanTV.id@SD",
+   "logo": "https://i.imgur.com/Qj1EFf1.png",
+   "groups": [
+    "Religious"
+   ],
+   "url": "https://tv.aliman.id/aliman/live.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Angel TV Indonesia (720p)",
+   "id": "AngelTV.in@Indonesia",
+   "logo": "https://i.imgur.com/qKLEGU7.png",
+   "groups": [
+    "Religious"
+   ],
+   "url": "https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Ashiil TV (480p)",
+   "id": "AshiilTV.id@SD",
+   "logo": "https://i.imgur.com/bTktkcr.png",
+   "groups": [
+    "Religious"
+   ],
+   "url": "https://wahyu1ptv.pages.dev/AshiilTV-HD.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Banjar TV (720p) [Not 24/7]",
+   "id": "BanjarTV.id@SD",
+   "logo": "https://i.imgur.com/TA76a10.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://banjartv.siar.us/banjartv/live/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Banten TV (720p) [Not 24/7]",
+   "id": "BantenTV.id@SD",
+   "logo": "https://i.imgur.com/tbtF40p.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "BMS TV (720p) [Not 24/7]",
+   "id": "BMSTV.id@SD",
+   "logo": "https://i.imgur.com/snMxng5.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "BRTV (Indonesia) (720p)",
+   "id": "BRTV.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "BTV (Indonesia) (1080p)",
+   "id": "BTV.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png",
+   "groups": [
+    "News"
+   ],
+   "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Bungo TV (480p) [Not 24/7]",
+   "id": "BungoTV.id@SD",
+   "logo": "https://i.imgur.com/OrCrtDA.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "DAAI TV",
+   "id": "DAAITV.id@SD",
+   "logo": "https://i.imgur.com/YC7JCHo.png",
+   "groups": [
+    "Religious"
+   ],
+   "url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Dens Food Channel [Not 24/7]",
+   "id": "DensFoodChannel.id@SD",
+   "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501416_tvchannels_v1.jpg",
+   "groups": [
+    "Cooking"
+   ],
+   "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Dhoho TV (720p)",
+   "id": "DhohoTV.id@SD",
+   "logo": "https://i.imgur.com/4Khyyfh.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "DMI TV (576i)",
+   "id": "DMITV.id@SD",
+   "logo": "https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png",
+   "groups": [
+    "Religious"
+   ],
+   "url": "https://tvstreamcast.com/tawaftv.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Garuda TV (1080p)",
+   "id": "GarudaTV.id@SD",
+   "logo": "https://i.imgur.com/sXsAcZ3.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Jambi TV",
+   "id": "JambiTV.id@SD",
+   "logo": "https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Jogja TV (720p) [Not 24/7]",
+   "id": "JogjaTV.id@SD",
+   "logo": "https://static.wikia.nocookie.net/logopedia/images/4/40/Jogjatvnew.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Lingkar TV",
+   "id": "LingkarTV.id@SD",
+   "logo": "https://lingkartv.com/assets/img/logo-square.png",
+   "groups": [
+    "Music",
+    "News",
+    "Religious"
+   ],
+   "url": "https://lingkartv.my.id/hls/lingkartv.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "MBG TV (1080p)",
+   "id": "MBGTV.id@FHD",
+   "logo": "https://i.imgur.com/t7GsFJN.jpeg",
+   "groups": [
+    "Legislative"
+   ],
+   "url": "https://stream.convergen.co/mbg_stream/smil:mbStream.smil/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Metro TV (Indonesia)",
+   "id": "MetroTV.id@SD",
+   "logo": "https://i.imgur.com/QnU70NI.png",
+   "groups": [
+    "News"
+   ],
+   "url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Moji (480p)",
+   "id": "Moji.id@SD",
+   "logo": "https://i.imgur.com/mM9zapJ.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "MQTV (720p) [Not 24/7]",
+   "id": "MQTV.id@SD",
+   "logo": "https://i.imgur.com/d8dQo6E.png",
+   "groups": [
+    "Religious"
+   ],
+   "url": "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Nusantara TV (1080p)",
+   "id": "NusantaraTV.id@SD",
+   "logo": "https://i.imgur.com/viun5hj.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Radar Tasikmalaya TV (720p) [Not 24/7]",
+   "id": "RadarTasikmalayaTV.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Logo_Radar_Tasikmalaya_TV.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Rodja TV (720p)",
+   "id": "RodjaTV.id@SD",
+   "logo": "https://i.imgur.com/XwCeHlC.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://rodjatv.com/rodjatv/live.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Salira TV (720p)",
+   "id": "SaliraTV.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Salira_TV.png",
+   "groups": [
+    "Culture",
+    "Lifestyle"
+   ],
+   "url": "https://live.salira.tv/p/3870/hybrid/play.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Sampit TV (720p) [Not 24/7]",
+   "id": "SampitTV.id@SD",
+   "logo": "https://i.imgur.com/8cFJa8G.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://sampit-tv.siar.us/live/sampit-tv.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Surau TV",
+   "id": "SurauTV.id@SD",
+   "logo": "https://i.imgur.com/CKoxcWL.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TATV (720p) [Not 24/7]",
+   "id": "TATV.id@SD",
+   "logo": "https://i.imgur.com/1f0EC7t.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://v2.siar.us/tatv/live.sdp/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "The Indonesia Channel (1080p)",
+   "id": "TheIndonesiaChannel.id@SD",
+   "logo": "https://i.imgur.com/jAAPgpV.png",
+   "groups": [
+    "Culture",
+    "Education"
+   ],
+   "url": "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Trans TV HD (720p)",
+   "id": "TransTV.id@HD",
+   "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/62/Trans_TV_2013.svg/960px-Trans_TV_2013.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Trans7 HD (720p)",
+   "id": "Trans7.id@HD",
+   "logo": "https://i.imgur.com/fAbGImS.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TV 9 Nusantara (720p)",
+   "id": "TV9Nusantara.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/id/e/ed/TV9_Nusantara.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TV Mu (720p) [Not 24/7]",
+   "id": "TVMu.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/id/d/d0/TvMu.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://e.siar.us/live/tvmu.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TV Tabalong (720p) [Not 24/7]",
+   "id": "TVTabalong.id@SD",
+   "logo": "https://i.imgur.com/2YhDH98.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Aceh (720p)",
+   "id": "TVRI.id@Aceh",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Bali (480p)",
+   "id": "TVRI.id@Bali",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Bangka Belitung (480p)",
+   "id": "TVRI.id@BangkaBelitung",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Bengkulu (480p)",
+   "id": "TVRI.id@Bengkulu",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Central Java (720p)",
+   "id": "TVRI.id@CentralJava",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Central Kalimantan (480p)",
+   "id": "TVRI.id@CentralKalimantan",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Central Sulawesi (720p)",
+   "id": "TVRI.id@CentralSulawesi",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI East Java (720p)",
+   "id": "TVRI.id@EastJava",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI East Kalimantan (720p)",
+   "id": "TVRI.id@EastKalimantan",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI East Nusa Tenggara (480p)",
+   "id": "TVRI.id@EastNusaTenggara",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Gorontalo (480p)",
+   "id": "TVRI.id@Gorontalo",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Jakarta (576i) [Not 24/7]",
+   "id": "TVRI.id@Jakarta",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Jambi (720p) [Not 24/7]",
+   "id": "TVRI.id@Jambi",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Lampung (720p)",
+   "id": "TVRI.id@Lampung",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Maluku (480p)",
+   "id": "TVRI.id@Maluku",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI North Sulawesi (1080p)",
+   "id": "TVRI.id@NorthSulawesi",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI North Sumatra (1080p)",
+   "id": "TVRI.id@NorthSumatra",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Papua (480p)",
+   "id": "TVRI.id@Papua",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Riau (720p) [Not 24/7]",
+   "id": "TVRI.id@Riau",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI South Kalimantan (720p)",
+   "id": "TVRI.id@SouthKalimantan",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI South Sulawesi (480p)",
+   "id": "TVRI.id@SouthSulawesi",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI South Sumatra (480p)",
+   "id": "TVRI.id@SouthSumatra",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Southeast Sulawesi (480p)",
+   "id": "TVRI.id@SoutheastSulawesi",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI West Java (480p)",
+   "id": "TVRI.id@WestJava",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI West Kalimantan (480p)",
+   "id": "TVRI.id@WestKalimantan",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI West Nusa Tenggara (720p)",
+   "id": "TVRI.id@WestNusaTenggara",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI West Papua (1080p)",
+   "id": "TVRI.id@WestPapua",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI West Sulawesi (720p)",
+   "id": "TVRI.id@WestSulawesi",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI West Sumatra (720p)",
+   "id": "TVRI.id@WestSumatra",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI World (1080p)",
+   "id": "TVRIWorld.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRIWorld.png/960px-TVRIWorld.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "TVRI Yogyakarta (720p)",
+   "id": "TVRI.id@Yogyakarta",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "UGTV (720p)",
+   "id": "UGTV.id@SD",
+   "logo": "https://i.imgur.com/iEKDH26.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Astro Blitar TV (720p)",
+   "id": "AstroBlitarTV.id@SD",
+   "logo": "https://i.imgur.com/rORKbGw.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Balikpapan TV (720p)",
+   "id": "BalikpapanTV.id@SD",
+   "logo": "https://i.imgur.com/P3whqna.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Bandung TV (360p)",
+   "id": "BandungTV.id@SD",
+   "logo": "https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://202.150.153.254:65500/bandungtvWEBSITE.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Batam TV (480p) [Not 24/7]",
+   "id": "BatamTV.id@SD",
+   "logo": "https://i.imgur.com/lo7YXnW.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Caruban TV (1080p)",
+   "id": "CarubanTV.id@HD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://stream.carubantv.id/hls/0/stream.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "CNBC Indonesia",
+   "id": "CNBCIndonesia.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/CNBC_Indonesia_2025.svg/960px-CNBC_Indonesia_2025.svg.png",
+   "groups": [
+    "Business"
+   ],
+   "url": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "CNN Indonesia",
+   "id": "CNNIndonesia.id@SD",
+   "logo": "https://i.imgur.com/l0JyOrm.png",
+   "groups": [
+    "News"
+   ],
+   "url": "https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Efarina TV (720p)",
+   "id": "EfarinaTV.id@SD",
+   "logo": "https://i.imgur.com/iYTimXh.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://live.efarinatv.com/hls/bgtaufikganteng.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "I Am Channel (576p)",
+   "id": "IAmChannel.id@SD",
+   "logo": "https://i.imgur.com/Gg6OcGT.png",
+   "groups": [
+    "Religious"
+   ],
+   "url": "https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Indonesiana.TV (720p)",
+   "id": "IndonesianaTV.id@SD",
+   "logo": "https://i.imgur.com/192wiS1.png",
+   "groups": [
+    "Entertainment"
+   ],
+   "url": "https://tvstreamcast.com/indonesiana.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Jawa Pos TV Jakarta (720p)",
+   "id": "JawaPosTV.id@Jakarta",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jawa_Pos_TV_2024.svg/960px-Jawa_Pos_TV_2024.svg.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "JTV (720p)",
+   "id": "JTV.id@SD",
+   "logo": "https://i.imgur.com/mIDWIQk.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "JTV Kediri (1080p) [Not 24/7]",
+   "id": "JTV.id@Kediri",
+   "logo": "https://i.imgur.com/mIDWIQk.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "JTV Madiun (720p)",
+   "id": "JTV.id@Madiun",
+   "logo": "https://i.imgur.com/mIDWIQk.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "JTV Malang (480p)",
+   "id": "JTV.id@Malang",
+   "logo": "https://i.imgur.com/mIDWIQk.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Kawanua TV (720p)",
+   "id": "KawanuaTV.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Madu TV (1080p) [Not 24/7]",
+   "id": "MaduTV.id@SD",
+   "logo": "https://i.imgur.com/cKpgbgW.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://re1.siar.us/madutv/hd720/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Music Information Channel (720p)",
+   "id": "MusicInformationChannel.id@SD",
+   "logo": "https://i.imgur.com/OUPGCWG.png",
+   "groups": [
+    "Music"
+   ],
+   "url": "https://mic.siar.us/mic/live/mic.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "PONTV (720p)",
+   "id": "PONTV.id@SD",
+   "logo": "https://i.imgur.com/P5erWzm.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "RCTV (Indonesia) (720p) [Not 24/7]",
+   "id": "RCTV.id@SD",
+   "logo": "https://i.imgur.com/CyIlt0y.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://v10.siar.us/rctv/live/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Riau TV (1080p) [Not 24/7]",
+   "id": "RiauTV.id@SD",
+   "logo": "https://i.imgur.com/1g8FtJi.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Sangaji TV (720p)",
+   "id": "SangajiTV.id@SD",
+   "logo": "https://i.imgur.com/4rTNT8F.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Selaparang TV (720p) [Not 24/7]",
+   "id": "SelaparangTV.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/id/c/ce/Logo_Selaparang_TV.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "SMTV (720p)",
+   "id": "SMTV.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://e.siar.us/live/smtv.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Sriwijaya TV (720p) [Not 24/7]",
+   "id": "SriwijayaTV.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/id/7/75/SriwijayaTV_2014.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Stara TV (720p)",
+   "id": "StaraTV.id@SumedangMajalengka",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://stream.staratv.id/hls/0/stream.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Stara TV Bandung (1080p)",
+   "id": "StaraTV.id@Bandung",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://bandung.staratv.id/hls/0/stream.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Stara TV Bojonegoro (720p)",
+   "id": "StaraTV.id@Bojonegoro",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://bojonegoro.staratv.id/hls/stream.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Stara TV Cianjur (720p)",
+   "id": "StaraTV.id@Cianjur",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://cianjur.staratv.id/hls/0/stream.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Stara TV Jakarta (1080p)",
+   "id": "StaraTV.id@Jakarta",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://jakarta.staratv.id/hls/0/stream.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Stara TV Malang (1080p)",
+   "id": "StaraTV.id@Malang",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://malang.staratv.id/hls/0/stream.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Stara TV Parahyangan (720p)",
+   "id": "StaraTV.id@Parahyangan",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://parahyangan.staratv.id/hls/0/stream.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Suara Surabaya Visual Radio (720p)",
+   "id": "SuaraSurabayaVisualRadio.id@Surabaya",
+   "logo": "https://upload.wikimedia.org/wikipedia/id/f/f8/Suara_Surabaya.svg",
+   "groups": [
+    "Interactive",
+    "News"
+   ],
+   "url": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "tvOne HD (720p)",
+   "id": "tvOne.id@HD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "U Channel",
+   "id": "UChannel.id@SD",
+   "logo": "https://i.imgur.com/qxkb0cy.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://srs.u-channel.tv/live/uchannel-tv.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "USM TV (1080p)",
+   "id": "USMTV.id@SD",
+   "logo": "https://usmtv.id/wp-content/uploads/2024/01/logo-large-1.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://play.fsa-stream.my.id/hls/siaran.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  }
+ ]
+}
