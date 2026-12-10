@@ -1,0 +1,39 @@
+name: Update daftar channel
+
+on:
+  schedule:
+    - cron: '0 20 * * *'   # setiap hari jam 03:00 WIB (20:00 UTC)
+  workflow_dispatch:        # bisa dijalankan manual dari tab Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-channels
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Ambil playlist dan tes semua link
+        run: node scripts/update-channels.mjs
+
+      - name: Simpan kalau ada perubahan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add channels.json dead-links.json
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan."
+          else
+            git commit -m "Update channel $(date -u +'%Y-%m-%d')"
+            git push
+          fi

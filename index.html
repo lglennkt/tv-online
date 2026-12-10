@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TV Online</title>
+<meta name="description" content="Web player TV online gratis dengan daftar channel dari playlist iptv-org.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: santai tapi rapi, seperti layar TV di ruang keluarga
+   IDEA: remote + layar: player besar di atas, deretan channel seperti tombol remote
+   PICTURE: player video itu sendiri
+   COLOUR/TYPE: malam gelap #0e1116, aksen merah siaran #e6261f, Figtree
+   LAYOUT: player kiri + daftar kanan di layar lebar, bertumpuk di HP */
+:root{color-scheme:light dark;--bg:light-dark(#f6f7f9,#0e1116);--panel:light-dark(#ffffff,#161a21);--ink:light-dark(#101418,#eef1f5);--mute:light-dark(#5b6470,#9aa3ae);--line:light-dark(#e3e6ea,#262c35);--acc:#e6261f;--acc2:#0a5cff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:14px max(3vw,16px);border-bottom:1px solid var(--line);background:var(--panel)}
+.logo{font-weight:800;font-size:22px;display:flex;align-items:center;gap:8px}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 25%,transparent)}
+.src{margin-left:auto;display:flex;gap:8px;flex:1 1 360px;max-width:560px}
+.src input{flex:1;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:15px}
+.btn{height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600;white-space:nowrap}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:focus-visible,input:focus-visible,.ch:focus-visible,.chip:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+
+main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;padding:20px max(3vw,16px);max-width:1440px;margin:0 auto}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+
+.stage{position:sticky;top:12px;align-self:start}
+@media(max-width:900px){.stage{position:static}}
+.screen{position:relative;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+video{width:100%;height:100%;display:block;background:#000}
+.overlay{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#eef1f5;padding:24px;background:radial-gradient(circle at 50% 40%,#1c2230,#000)}
+.overlay[hidden]{display:none}
+.overlay b{display:block;font-size:22px;margin-bottom:6px}
+.overlay p{margin:0;color:#aab3bf;max-width:44ch}
+.now{display:flex;align-items:center;gap:12px;margin-top:14px}
+.now img,.now .ph{width:48px;height:48px;border-radius:10px;object-fit:contain;background:var(--panel);border:1px solid var(--line)}
+.now h2{margin:0;font-size:22px;line-height:1.15}
+.now small{color:var(--mute)}
+.live{margin-left:auto;font-size:13px;font-weight:800;color:#fff;background:var(--acc);padding:3px 9px;border-radius:6px}
+.live[hidden]{display:none}
+.ctrl{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+
+.list{background:var(--panel);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;max-height:calc(100vh - 110px);min-height:420px}
+@media(max-width:900px){.list{max-height:none}}
+.tools{padding:14px;border-bottom:1px solid var(--line);display:grid;gap:10px}
+.tools input[type=search]{height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px;width:100%}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+.chip{flex:none;height:34px;padding:0 12px;border-radius:17px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:14px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
+.meta label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.chs{overflow-y:auto;padding:8px;display:grid;gap:4px;align-content:start;flex:1}
+.ch{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:10px;border:0;background:none;text-align:left;cursor:pointer;width:100%;min-height:56px}
+.ch:hover{background:var(--bg)}
+.ch[aria-current=true]{background:color-mix(in srgb,var(--acc) 14%,transparent)}
+.ch img,.ph{width:40px;height:40px;flex:none;border-radius:8px;object-fit:contain;background:var(--bg)}
+.ph{display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--mute)}
+.ch .t{flex:1;overflow:hidden}
+.ch .n{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ch .g{font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fav{flex:none;width:36px;height:36px;border-radius:8px;display:grid;place-items:center;font-size:20px;color:var(--mute);cursor:pointer}
+.fav.on{color:#ffb400}
+.empty{padding:40px 16px;text-align:center;color:var(--mute)}
+footer{text-align:center;font-size:13px;color:var(--mute);padding:8px 16px 28px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><i></i>TV Online</div>
+  <form class="src" id="srcForm">
+    <input id="srcUrl" type="url" aria-label="URL playlist M3U" placeholder="URL playlist .m3u">
+    <button class="btn pri" type="submit">Muat</button>
+  </form>
+</header>
+
+<main>
+  <section class="stage">
+    <div class="screen">
+      <video id="video" controls playsinline></video>
+      <div class="overlay" id="overlay"><div><b>Pilih channel</b><p>Klik salah satu channel di daftar untuk mulai menonton.</p></div></div>
+    </div>
+    <div class="now">
+      <span class="ph" id="nowLogo">TV</span>
+      <div><h2 id="nowName">Belum ada channel</h2><small id="nowGroup">—</small></div>
+      <span class="live" id="liveTag" hidden>LIVE</span>
+    </div>
+    <div class="ctrl">
+      <button class="btn" id="prevBtn" type="button">◀ Sebelumnya</button>
+      <button class="btn" id="nextBtn" type="button">Berikutnya ▶</button>
+      <button class="btn" id="favBtn" type="button">☆ Favorit</button>
+    </div>
+  </section>
+
+  <section class="list" aria-label="Daftar channel">
+    <div class="tools">
+      <input type="search" id="q" placeholder="Cari channel…" aria-label="Cari channel">
+      <div class="chips" id="chips"></div>
+      <div class="meta">
+        <span id="count">Memuat playlist…</span>
+        <label title="Sembunyikan channel HTTP dan yang ditolak browser (CORS)"><input type="checkbox" id="httpsOnly"> Hanya yang bisa diputar</label>
+      </div>
+    </div>
+    <div class="chs" id="chs"></div>
+  </section>
+</main>
+
+<footer>Daftar channel dari <a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org</a> — hanya siaran yang tersedia publik. Link bisa mati sewaktu-waktu.</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+<script>
+{
+const LOCAL_JSON = 'channels.json'; // dibuat otomatis oleh GitHub Actions
+const DEFAULT_URL = 'https://iptv-org.github.io/iptv/countries/id.m3u'; // cadangan kalau channels.json belum ada
+const $ = id => document.getElementById(id);
+const video = $('video'), overlay = $('overlay');
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+};
+
+let channels = [], view = [], current = null, hls = null;
+let group = store.get('tv.group', 'Semua');
+let favs = new Set(store.get('tv.favs', []));
+const pageIsHttps = location.protocol === 'https:';
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const initials = n => n.replace(/\(.*?\)|\[.*?\]/g, '').trim().split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase() || 'TV';
+
+// Parser M3U: baca #EXTINF (atribut + nama), lalu baris URL berikutnya
+function parseM3U(text) {
+  const out = [];
+  let info = null;
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line) continue;
+    if (line.startsWith('#EXTINF')) {
+      const attrs = {};
+      line.replace(/([\w-]+)="([^"]*)"/g, (_, k, v) => { attrs[k] = v; });
+      // nama = teks setelah koma pertama sesudah atribut terakhir (nama boleh mengandung koma)
+      const comma = line.indexOf(',', Math.max(line.lastIndexOf('"'), 0));
+      const name = comma >= 0 ? line.slice(comma + 1).trim() : 'Tanpa nama';
+      info = {
+        name,
+        logo: attrs['tvg-logo'] || '',
+        groups: (attrs['group-title'] || 'Lainnya').split(';').map(s => s.trim()).filter(Boolean),
+        id: attrs['tvg-id'] || ''
+      };
+    } else if (!line.startsWith('#') && info) {
+      info.url = line;
+      info.key = info.id || info.name + '|' + line;
+      out.push(info);
+      info = null;
+    }
+  }
+  return out;
+}
+
+let updatedText = '';
+
+// Bisa baca channels.json (hasil GitHub Actions) atau playlist .m3u biasa
+async function fetchChannels(url) {
+  const res = await fetch(url, { cache: 'no-cache' });
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  const text = await res.text();
+  let list, updated = '';
+  if (text.trimStart().startsWith('{')) {
+    const data = JSON.parse(text);
+    list = (data.channels || []).map(c => ({
+      name: String(c.name || 'Tanpa nama'), logo: String(c.logo || ''), id: String(c.id || ''),
+      groups: Array.isArray(c.groups) && c.groups.length ? c.groups.map(String) : ['Lainnya'],
+      url: String(c.url || ''), playable: c.playable !== false,
+      key: String(c.id || '') || c.name + '|' + c.url
+    })).filter(c => c.url);
+    if (data.updated) {
+      const d = new Date(data.updated);
+      if (!isNaN(d)) updated = d.toLocaleString('id-ID', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+    }
+  } else {
+    list = parseM3U(text);
+  }
+  if (!list.length) throw new Error('Playlist kosong atau formatnya tidak dikenali');
+  return { list, updated };
+}
+
+async function load(url, { remember = true, fallback = null } = {}) {
+  $('count').textContent = 'Memuat playlist…';
+  $('chs').innerHTML = '';
+  try {
+    const r = await fetchChannels(url);
+    channels = r.list; updatedText = r.updated;
+    $('srcUrl').value = url;
+    if (remember) store.set('tv.src2', url);
+    buildChips();
+    render();
+  } catch (e) {
+    if (fallback) return typeof fallback === 'function' ? fallback() : load(fallback, { remember: false });
+    channels = [];
+    $('count').textContent = 'Gagal memuat';
+    $('chs').innerHTML = `<div class="empty">Playlist tidak bisa dimuat (${esc(e.message)}).<br>Cek URL-nya, atau server playlist menolak akses dari domain lain (CORS).</div>`;
+  }
+}
+const loadDefault = () => load(LOCAL_JSON, { remember: false, fallback: DEFAULT_URL });
+
+function buildChips() {
+  const counts = {};
+  channels.forEach(c => c.groups.forEach(g => counts[g] = (counts[g] || 0) + 1));
+  const names = ['Semua', 'Favorit', ...Object.keys(counts).sort((a, b) => counts[b] - counts[a])];
+  if (!names.includes(group)) group = 'Semua';
+  $('chips').innerHTML = names.map(n =>
+    `<button class="chip" type="button" data-g="${esc(n)}" aria-pressed="${n === group}">${esc(n)}${counts[n] ? ' · ' + counts[n] : ''}</button>`).join('');
+}
+
+function render() {
+  const q = $('q').value.trim().toLowerCase();
+  const httpsOnly = $('httpsOnly').checked;
+  view = channels.filter(c =>
+    (group === 'Semua' || (group === 'Favorit' ? favs.has(c.key) : c.groups.includes(group))) &&
+    (!q || c.name.toLowerCase().includes(q)) &&
+    (!httpsOnly || (c.url.startsWith('https:') && c.playable !== false)));
+  $('count').textContent = `${view.length} dari ${channels.length} channel` + (updatedText ? ` · diperbarui ${updatedText}` : '');
+  if (!view.length) {
+    $('chs').innerHTML = `<div class="empty">${group === 'Favorit' ? 'Belum ada favorit. Klik ☆ di samping channel untuk menyimpannya.' : 'Tidak ada channel yang cocok.'}</div>`;
+    return;
+  }
+  $('chs').innerHTML = view.map((c, i) => `
+    <div class="ch" role="button" tabindex="0" data-i="${i}" aria-current="${current && current.key === c.key}">
+      ${c.logo ? `<img src="${esc(c.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="ph">${esc(initials(c.name))}</span>`}
+      <span class="t"><div class="n">${esc(c.name)}</div><div class="g">${esc(c.groups.join(', '))}</div></span>
+      <span class="fav ${favs.has(c.key) ? 'on' : ''}" data-fav="${i}" role="button" aria-label="Favorit" title="Favorit">${favs.has(c.key) ? '★' : '☆'}</span>
+    </div>`).join('');
+}
+
+function showOverlay(title, text) {
+  overlay.hidden = false;
+  overlay.innerHTML = `<div><b>${esc(title)}</b><p>${esc(text)}</p></div>`;
+}
+
+function play(c) {
+  current = c;
+  if (hls) { hls.destroy(); hls = null; }
+  video.removeAttribute('src'); video.load();
+  $('nowName').textContent = c.name;
+  $('nowGroup').textContent = c.groups.join(', ');
+  const logo = $('nowLogo');
+  logo.outerHTML = c.logo
+    ? `<img id="nowLogo" src="${esc(c.logo)}" alt="" referrerpolicy="no-referrer">`
+    : `<span class="ph" id="nowLogo">${esc(initials(c.name))}</span>`;
+  $('liveTag').hidden = true;
+  updateFavBtn();
+  document.querySelectorAll('.ch').forEach(el => el.setAttribute('aria-current', view[+el.dataset.i]?.key === c.key));
+
+  if (pageIsHttps && c.url.startsWith('http:')) {
+    showOverlay('Stream diblokir browser', 'Channel ini masih memakai HTTP, sedangkan halaman ini HTTPS. Coba channel lain, atau centang "Hanya yang bisa diputar".');
+    return;
+  }
+  showOverlay('Menyambungkan…', c.name);
+
+  const ok = () => { overlay.hidden = true; $('liveTag').hidden = false; };
+  const fail = msg => showOverlay('Channel tidak bisa diputar', msg || 'Stream mungkin sedang mati atau menolak diputar dari situs lain. Coba channel berikutnya.');
+
+  if (window.Hls && Hls.isSupported()) {
+    hls = new Hls({ enableWorker: true, lowLatencyMode: true });
+    hls.loadSource(c.url);
+    hls.attachMedia(video);
+    hls.on(Hls.Events.MANIFEST_PARSED, () => video.play().then(ok).catch(() => { overlay.hidden = true; }));
+    hls.on(Hls.Events.ERROR, (_, d) => {
+      if (!d.fatal) return;
+      if (d.type === Hls.ErrorTypes.MEDIA_ERROR) { hls.recoverMediaError(); return; }
+      hls.destroy(); hls = null; fail();
+    });
+  } else if (video.canPlayType('application/vnd.apple.mpegurl') || !/\.m3u8/i.test(c.url)) {
+    video.src = c.url; // Safari/iOS putar HLS bawaan
+    video.play().then(ok).catch(() => { overlay.hidden = true; });
+    video.onerror = () => fail();
+  } else {
+    fail('Browser ini tidak mendukung pemutaran HLS.');
+  }
+  video.onplaying = ok;
+}
+
+function step(d) {
+  if (!view.length) return;
+  const i = current ? view.findIndex(c => c.key === current.key) : -1;
+  play(view[(i + d + view.length) % view.length]);
+}
+
+function toggleFav(c) {
+  favs.has(c.key) ? favs.delete(c.key) : favs.add(c.key);
+  store.set('tv.favs', [...favs]);
+  render(); updateFavBtn();
+}
+function updateFavBtn() {
+  $('favBtn').textContent = current && favs.has(current.key) ? '★ Favorit' : '☆ Favorit';
+}
+
+// Event
+$('chs').addEventListener('click', e => {
+  const f = e.target.closest('[data-fav]');
+  if (f) { e.stopPropagation(); toggleFav(view[+f.dataset.fav]); return; }
+  const el = e.target.closest('.ch');
+  if (el) play(view[+el.dataset.i]);
+});
+$('chs').addEventListener('keydown', e => {
+  const el = e.target.closest('.ch');
+  if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); play(view[+el.dataset.i]); }
+});
+$('chs').addEventListener('error', e => {
+  if (e.target.tagName === 'IMG') {
+    const n = e.target.closest('.ch')?.querySelector('.n')?.textContent || 'TV';
+    e.target.outerHTML = `<span class="ph">${esc(initials(n))}</span>`;
+  }
+}, true);
+$('chips').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  group = b.dataset.g; store.set('tv.group', group);
+  document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
+  render();
+});
+$('q').addEventListener('input', render);
+$('httpsOnly').addEventListener('change', () => { store.set('tv.https', $('httpsOnly').checked); render(); });
+$('prevBtn').onclick = () => step(-1);
+$('nextBtn').onclick = () => step(1);
+$('favBtn').onclick = () => current && toggleFav(current);
+$('srcForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const u = $('srcUrl').value.trim();
+  if (!u || u === LOCAL_JSON) { try { localStorage.removeItem('tv.src2'); } catch {} loadDefault(); }
+  else load(u);
+});
+document.addEventListener('keydown', e => {
+  if (e.target.matches('input')) return;
+  if (e.key === 'ArrowDown' || e.key === 'PageDown') { e.preventDefault(); step(1); }
+  if (e.key === 'ArrowUp' || e.key === 'PageUp') { e.preventDefault(); step(-1); }
+});
+
+// Mulai
+$('httpsOnly').checked = store.get('tv.https', pageIsHttps);
+$('srcUrl').placeholder = 'Kosongkan untuk daftar bawaan (channels.json)';
+const saved = store.get('tv.src2', null);
+saved ? load(saved, { fallback: loadDefault }) : loadDefault();
+}
+</script>
+</body>
+</html>

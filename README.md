@@ -1,2 +1,44 @@
-# tv-online
-Web player TV online
+# TV Online
+
+Web player TV online gratis. Daftar channel diambil dari [iptv-org](https://github.com/iptv-org/iptv) (hanya siaran yang tersedia publik), dites otomatis setiap hari, lalu disimpan ke `channels.json`.
+
+## Isi repo
+
+| File | Fungsi |
+|---|---|
+| `index.html` | Web player (hls.js), pencarian, kategori, favorit |
+| `scripts/update-channels.mjs` | Ambil playlist, tes setiap stream, simpan yang hidup |
+| `.github/workflows/update-channels.yml` | Jalankan script tiap hari jam 03:00 WIB |
+| `channels.json` | Dibuat otomatis: channel yang hidup |
+| `dead-links.json` | Dibuat otomatis: channel yang mati + alasannya |
+
+## Cara pasang
+
+1. Upload semua file ini ke repo GitHub (struktur folder harus sama, termasuk `.github/workflows/`).
+2. **Settings → Pages**: Branch `main`, folder `/ (root)`, lalu Save.
+3. **Settings → Actions → General → Workflow permissions**: pilih *Read and write permissions*, lalu Save.
+4. Buka tab **Actions**, pilih *Update daftar channel*, lalu klik **Run workflow** supaya `channels.json` langsung dibuat.
+5. Buka `https://<username>.github.io/<nama-repo>/`.
+
+Sebelum `channels.json` ada, player otomatis memakai playlist iptv-org langsung.
+
+## Arti status channel di `channels.json`
+
+- `https`: stream pakai HTTPS (wajib di GitHub Pages)
+- `cors`: server stream mengizinkan diputar dari situs lain
+- `playable`: `https` + `cors` + tidak butuh header khusus. Hanya channel ini yang tampil kalau "Hanya yang bisa diputar" dicentang.
+
+## Pengaturan (opsional)
+
+Isi di bagian `env:` pada langkah "Ambil playlist" di file workflow:
+
+- `PLAYLIST_URL`: playlist lain, misalnya `https://iptv-org.github.io/iptv/categories/news.m3u`
+- `TIMEOUT_MS`: batas waktu tes per channel (default 10000)
+- `CONCURRENCY`: jumlah tes bersamaan (default 20)
+
+## Jalankan di komputer sendiri
+
+```bash
+node scripts/update-channels.mjs   # butuh Node 18+
+npx serve .                         # lalu buka http://localhost:3000
+```
