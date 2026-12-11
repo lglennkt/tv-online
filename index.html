@@ -69,6 +69,8 @@ video{width:100%;height:100%;display:block;background:#000}
 .fav{flex:none;width:36px;height:36px;border-radius:8px;display:grid;place-items:center;font-size:20px;color:var(--mute);cursor:pointer}
 .fav.on{color:#ffb400}
 .empty{padding:40px 16px;text-align:center;color:var(--mute)}
+a.ch{color:inherit;text-decoration:none}
+.ext{display:inline-block;margin-left:6px;font-size:11px;font-weight:800;color:var(--acc2);border:1px solid color-mix(in srgb,var(--acc2) 40%,transparent);border-radius:5px;padding:0 5px;vertical-align:2px}
 footer{text-align:center;font-size:13px;color:var(--mute);padding:8px 16px 28px}
 footer a{color:inherit}
 </style>
@@ -127,7 +129,9 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
 };
 
-let channels = [], view = [], current = null, hls = null;
+let channels = [], official = [], view = [], current = null, hls = null;
+const OFFICIAL_JSON = 'official-channels.json'; // daftar link situs resmi, bisa diedit sendiri
+const allChannels = () => channels.concat(official);
 let group = store.get('tv.group', 'Semua');
 let favs = new Set(store.get('tv.favs', []));
 const pageIsHttps = location.protocol === 'https:';
@@ -212,7 +216,7 @@ const loadDefault = () => load(LOCAL_JSON, { remember: false, fallback: DEFAULT_
 
 function buildChips() {
   const counts = {};
-  channels.forEach(c => c.groups.forEach(g => counts[g] = (counts[g] || 0) + 1));
+  allChannels().forEach(c => c.groups.forEach(g => counts[g] = (counts[g] || 0) + 1));
   const names = ['Semua', 'Favorit', ...Object.keys(counts).sort((a, b) => counts[b] - counts[a])];
   if (!names.includes(group)) group = 'Semua';
   $('chips').innerHTML = names.map(n =>
@@ -222,21 +226,32 @@ function buildChips() {
 function render() {
   const q = $('q').value.trim().toLowerCase();
   const httpsOnly = $('httpsOnly').checked;
-  view = channels.filter(c =>
+  const all = allChannels();
+  view = all.filter(c =>
     (group === 'Semua' || (group === 'Favorit' ? favs.has(c.key) : c.groups.includes(group))) &&
     (!q || c.name.toLowerCase().includes(q)) &&
-    (!httpsOnly || (c.url.startsWith('https:') && c.playable !== false)));
-  $('count').textContent = `${view.length} dari ${channels.length} channel` + (updatedText ? ` · diperbarui ${updatedText}` : '');
+    (c.official || !httpsOnly || (c.url.startsWith('https:') && c.playable !== false)));
+  $('count').textContent = `${view.length} dari ${all.length} channel` + (updatedText ? ` · diperbarui ${updatedText}` : '');
   if (!view.length) {
     $('chs').innerHTML = `<div class="empty">${group === 'Favorit' ? 'Belum ada favorit. Klik ☆ di samping channel untuk menyimpannya.' : 'Tidak ada channel yang cocok.'}</div>`;
     return;
   }
-  $('chs').innerHTML = view.map((c, i) => `
+  $('chs').innerHTML = view.map((c, i) => {
+    const logo = c.logo ? `<img src="${esc(c.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="ph">${esc(initials(c.name))}</span>`;
+    const fav = `<span class="fav ${favs.has(c.key) ? 'on' : ''}" data-fav="${i}" role="button" aria-label="Favorit" title="Favorit">${favs.has(c.key) ? '★' : '☆'}</span>`;
+    if (c.official) return `
+    <a class="ch off" href="${esc(c.url)}" target="_blank" rel="noopener" data-i="${i}" title="Buka siaran resmi ${esc(c.name)} di tab baru">
+      ${logo}
+      <span class="t"><div class="n">${esc(c.name)} <span class="ext">Situs resmi ↗</span></div><div class="g">${esc(c.site)}</div></span>
+      ${fav}
+    </a>`;
+    return `
     <div class="ch" role="button" tabindex="0" data-i="${i}" aria-current="${current && current.key === c.key}">
-      ${c.logo ? `<img src="${esc(c.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="ph">${esc(initials(c.name))}</span>`}
+      ${logo}
       <span class="t"><div class="n">${esc(c.name)}</div><div class="g">${esc(c.groups.join(', '))}</div></span>
-      <span class="fav ${favs.has(c.key) ? 'on' : ''}" data-fav="${i}" role="button" aria-label="Favorit" title="Favorit">${favs.has(c.key) ? '★' : '☆'}</span>
-    </div>`).join('');
+      ${fav}
+    </div>`;
+  }).join('');
 }
 
 function showOverlay(title, text) {
@@ -288,9 +303,10 @@ function play(c) {
 }
 
 function step(d) {
-  if (!view.length) return;
-  const i = current ? view.findIndex(c => c.key === current.key) : -1;
-  play(view[(i + d + view.length) % view.length]);
+  const playable = view.filter(c => !c.official);
+  if (!playable.length) return;
+  const i = current ? playable.findIndex(c => c.key === current.key) : -1;
+  play(playable[(i + d + playable.length) % playable.length]);
 }
 
 function toggleFav(c) {
@@ -305,13 +321,13 @@ function updateFavBtn() {
 // Event
 $('chs').addEventListener('click', e => {
   const f = e.target.closest('[data-fav]');
-  if (f) { e.stopPropagation(); toggleFav(view[+f.dataset.fav]); return; }
+  if (f) { e.preventDefault(); e.stopPropagation(); toggleFav(view[+f.dataset.fav]); return; }
   const el = e.target.closest('.ch');
-  if (el) play(view[+el.dataset.i]);
+  if (el && !el.classList.contains('off')) play(view[+el.dataset.i]);
 });
 $('chs').addEventListener('keydown', e => {
   const el = e.target.closest('.ch');
-  if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); play(view[+el.dataset.i]); }
+  if (el && !el.classList.contains('off') && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); play(view[+el.dataset.i]); }
 });
 $('chs').addEventListener('error', e => {
   if (e.target.tagName === 'IMG') {
@@ -346,7 +362,24 @@ document.addEventListener('keydown', e => {
 $('httpsOnly').checked = store.get('tv.https', pageIsHttps);
 $('srcUrl').placeholder = 'Kosongkan untuk daftar bawaan (channels.json)';
 const saved = store.get('tv.src2', null);
+async function loadOfficial() {
+  try {
+    const res = await fetch(OFFICIAL_JSON, { cache: 'no-cache' });
+    if (!res.ok) return;
+    const data = await res.json();
+    official = (Array.isArray(data.channels) ? data.channels : []).map(c => {
+      const url = String(c.url || '');
+      let site = '';
+      try { site = new URL(url).hostname.replace(/^www\./, ''); } catch { return null; }
+      if (!/^https:/.test(url)) return null;
+      return { name: String(c.name || 'Tanpa nama'), logo: String(c.logo || ''), url, site,
+               groups: ['Situs resmi'], official: true, key: 'official|' + url };
+    }).filter(Boolean);
+    buildChips(); render();
+  } catch {}
+}
 saved ? load(saved, { fallback: loadDefault }) : loadDefault();
+loadOfficial();
 }
 </script>
 </body>

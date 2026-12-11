@@ -1,0 +1,19 @@
+{
+ "catatan": "Link ke halaman live streaming RESMI milik stasiun TV. Penonton dibawa ke situs mereka di tab baru. Hanya link https yang ditampilkan. Edit file ini kalau ada link yang berubah.",
+ "channels": [
+  { "name": "RCTI", "url": "https://www.rctiplus.com/tv/rcti" },
+  { "name": "MNCTV", "url": "https://www.rctiplus.com/tv/mnctv" },
+  { "name": "GTV", "url": "https://www.rctiplus.com/tv/gtv" },
+  { "name": "iNews", "url": "https://www.rctiplus.com/tv/inews" },
+  { "name": "SCTV", "url": "https://www.vidio.com/live/204-sctv" },
+  { "name": "Indosiar", "url": "https://www.vidio.com/live/205-indosiar" },
+  { "name": "Trans TV", "url": "https://www.transtv.co.id/live" },
+  { "name": "Trans7", "url": "https://www.transtv.co.id/live/trans7" },
+  { "name": "CNN Indonesia", "url": "https://www.cnnindonesia.com/tv" },
+  { "name": "Kompas TV", "url": "https://www.kompas.tv/live" },
+  { "name": "Metro TV", "url": "https://www.metrotvnews.com/live" },
+  { "name": "tvOne", "url": "https://www.tvonenews.com/live" },
+  { "name": "ANTV", "url": "https://www.antvklik.com" },
+  { "name": "BTV", "url": "https://www.beritasatu.com/btv-live-streaming" }
+ ]
+}
