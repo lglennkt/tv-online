@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-11T06:35:52.566Z",
+ "updated": "2026-12-11T10:06:07.159Z",
  "source": "https://iptv-org.github.io/iptv/countries/id.m3u",
  "total": 177,
- "alive": 207,
- "playable": 155,
+ "alive": 209,
+ "playable": 161,
  "international": {
   "picked": 100,
   "target": 100,
   "alive": 100,
-  "autoAdded": 28,
-  "playable": 88,
+  "autoAdded": 29,
+  "playable": 91,
   "missing": [
    "Newsmax",
    "ABC Australia",
@@ -36,6 +36,7 @@
    "TV5Monde Info",
    "KBS World",
    "YTN",
+   "VTV4",
    "TVBS News",
    "Docurama",
    "Fight Network",
@@ -64,6 +65,18 @@
     "Religious"
    ],
    "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Al-Iman TV (Indonesia) (720p)",
+   "id": "AlImanTV.id@SD",
+   "logo": "https://i.imgur.com/Qj1EFf1.png",
+   "groups": [
+    "Religious"
+   ],
+   "url": "https://tv.aliman.id/aliman/live.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -213,6 +226,18 @@
    "playable": true
   },
   {
+   "name": "Duta TV (360p) [Not 24/7]",
+   "id": "DutaTV.id@SD",
+   "logo": "https://i.imgur.com/B4JW54M.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://dutatv.siar.us/dutatv/live/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
    "name": "Ficom Channel (720p)",
    "id": "FicomChannel.id@SD",
    "logo": "https://i.imgur.com/KMEf0Cc.png",
@@ -306,6 +331,18 @@
     "General"
    ],
    "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "MQTV (720p) [Not 24/7]",
+   "id": "MQTV.id@SD",
+   "logo": "https://i.imgur.com/d8dQo6E.png",
+   "groups": [
+    "Religious"
+   ],
+   "url": "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -1009,6 +1046,30 @@
    "playable": false
   },
   {
+   "name": "JTV (720p)",
+   "id": "JTV.id@SD",
+   "logo": "https://i.imgur.com/mIDWIQk.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "JTV Kediri (1080p) [Not 24/7]",
+   "id": "JTV.id@Kediri",
+   "logo": "https://i.imgur.com/mIDWIQk.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
    "name": "JTV Madiun (720p)",
    "id": "JTV.id@Madiun",
    "logo": "https://i.imgur.com/mIDWIQk.png",
@@ -1016,18 +1077,6 @@
     "General"
    ],
    "url": "http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8",
-   "https": false,
-   "cors": true,
-   "playable": false
-  },
-  {
-   "name": "JTV Madura (480p) [Not 24/7]",
-   "id": "JTV.id@Madura",
-   "logo": "https://i.imgur.com/mIDWIQk.png",
-   "groups": [
-    "General"
-   ],
-   "url": "http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8",
    "https": false,
    "cors": true,
    "playable": false
@@ -1113,18 +1162,6 @@
    ],
    "url": "https://v10.siar.us/rctv/live/playlist.m3u8",
    "https": true,
-   "cors": true,
-   "playable": false
-  },
-  {
-   "name": "Riau TV (1080p) [Not 24/7]",
-   "id": "RiauTV.id@SD",
-   "logo": "https://i.imgur.com/1g8FtJi.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8",
-   "https": false,
    "cors": true,
    "playable": false
   },
@@ -1282,18 +1319,6 @@
    ],
    "url": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
    "https": true,
-   "cors": true,
-   "playable": false
-  },
-  {
-   "name": "Sultra TV (720p) [Not 24/7]",
-   "id": "SultraTV.id@SD",
-   "logo": "https://i.imgur.com/cmpbNJz.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
-   "https": false,
    "cors": true,
    "playable": false
   },
@@ -1698,19 +1723,6 @@
    "playable": false
   },
   {
-   "name": "VTV4",
-   "id": "intl:VTV4.vn@HD",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/VTV4_logo_2026.png",
-   "groups": [
-    "Internasional",
-    "Asia"
-   ],
-   "url": "https://dethich.pw/vtv4/index.m3u8",
-   "https": true,
-   "cors": false,
-   "playable": false
-  },
-  {
    "name": "NASA TV",
    "id": "intl:NasaTV.mk@SD",
    "logo": "https://i.imgur.com/9rB4VZy.png",
@@ -1759,8 +1771,8 @@
    ],
    "url": "https://lds-realwild-samsungau.amagi.tv/playlist.m3u8",
    "https": true,
-   "cors": false,
-   "playable": false
+   "cors": true,
+   "playable": true
   },
   {
    "name": "Magellan TV",
@@ -2175,8 +2187,8 @@
    ],
    "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8",
    "https": true,
-   "cors": false,
-   "playable": false
+   "cors": true,
+   "playable": true
   },
   {
    "name": "Makkah Live (Quran TV)",
@@ -2656,6 +2668,20 @@
     "Musik"
    ],
    "url": "https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true,
+   "auto": true
+  },
+  {
+   "name": "3ABN Kids",
+   "id": "intl:3ABNKids.us@SD",
+   "logo": "https://i.imgur.com/z3npqO1.png",
+   "groups": [
+    "Internasional",
+    "Anak-anak"
+   ],
+   "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
