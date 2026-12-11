@@ -9,6 +9,8 @@ Web player TV online gratis. Daftar channel diambil dari [iptv-org](https://gith
 | `index.html` | Web player (hls.js), pencarian, kategori, favorit |
 | `scripts/update-channels.mjs` | Ambil playlist, tes setiap stream, simpan yang hidup |
 | `.github/workflows/update-channels.yml` | Jalankan script tiap hari jam 03:00 WIB |
+| `official-channels.json` | Link ke situs live streaming resmi stasiun TV (dibuka di tab baru) |
+| `international.json` | 30 channel luar negeri pilihan, dicari otomatis di playlist iptv-org |
 | `channels.json` | Dibuat otomatis: channel yang hidup |
 | `dead-links.json` | Dibuat otomatis: channel yang mati + alasannya |
 
@@ -42,3 +44,13 @@ Isi di bagian `env:` pada langkah "Ambil playlist" di file workflow:
 node scripts/update-channels.mjs   # butuh Node 18+
 npx serve .                         # lalu buka http://localhost:3000
 ```
+
+## Channel internasional
+
+Edit `international.json` untuk menambah atau menghapus channel. Tiap baris berisi:
+
+- `name`: nama yang tampil di player
+- `match`: pola nama di playlist iptv-org (regex, tidak peka huruf besar/kecil), misalnya `^DW English`
+- `group`: sub-kategori (Berita Dunia, Asia, dan seterusnya)
+
+Setiap hari script mencari maksimal 5 stream yang cocok per channel, mengetes semuanya, lalu memakai yang terbaik. Channel yang tidak ditemukan atau mati semua tercatat di log Actions dan di bagian `international` pada `channels.json`.

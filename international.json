@@ -1,0 +1,39 @@
+{
+ "catatan": "Daftar channel luar negeri pilihan. 'match' = pola nama channel di playlist iptv-org (tidak peka huruf besar/kecil). Script mencari stream yang cocok, mengetesnya, lalu memakai yang terbaik. Hapus/tambah baris sesukamu.",
+ "channels": [
+  { "name": "Al Jazeera English", "match": "^Al Jazeera English", "group": "Berita Dunia" },
+  { "name": "DW English", "match": "^DW English", "group": "Berita Dunia" },
+  { "name": "France 24 English", "match": "^France 24 English", "group": "Berita Dunia" },
+  { "name": "CNA", "match": "^(CNA|Channel NewsAsia)\\b", "group": "Berita Dunia" },
+  { "name": "NHK World-Japan", "match": "^NHK World", "group": "Berita Dunia" },
+  { "name": "Euronews English", "match": "^Euronews English", "group": "Berita Dunia" },
+  { "name": "TRT World", "match": "^TRT World", "group": "Berita Dunia" },
+  { "name": "CGTN", "match": "^CGTN( English)?( \\(|$)", "group": "Berita Dunia" },
+  { "name": "ABC News Live", "match": "^ABC News Live", "group": "Berita Dunia" },
+  { "name": "Sky News", "match": "^Sky News( \\(|$)", "group": "Berita Dunia" },
+  { "name": "CBS News 24/7", "match": "^CBS News( 24/7)?( \\(|$)", "group": "Berita Dunia" },
+  { "name": "NBC News NOW", "match": "^NBC News Now", "group": "Berita Dunia" },
+  { "name": "Bloomberg", "match": "^Bloomberg (TV|Television)", "group": "Berita Dunia" },
+  { "name": "WION", "match": "^WION", "group": "Berita Dunia" },
+  { "name": "Africanews", "match": "^Africanews", "group": "Berita Dunia" },
+  { "name": "i24NEWS English", "match": "^i24NEWS English", "group": "Berita Dunia" },
+  { "name": "TV5Monde Info", "match": "^TV5Monde Info", "group": "Berita Dunia" },
+
+  { "name": "Arirang TV", "match": "^Arirang( TV| World)?( \\(|$)", "group": "Asia" },
+  { "name": "KBS World", "match": "^KBS World", "group": "Asia" },
+  { "name": "Astro Awani", "match": "^Astro Awani", "group": "Asia" },
+  { "name": "Bernama TV", "match": "^Bernama", "group": "Asia" },
+  { "name": "TV Alhijrah", "match": "^TV ?Al ?Hijrah", "group": "Asia" },
+
+  { "name": "NASA TV", "match": "^NASA (TV|\\+)", "group": "Sains & Dokumenter" },
+  { "name": "CGTN Documentary", "match": "^CGTN Documentary", "group": "Sains & Dokumenter" },
+  { "name": "Love Nature", "match": "^Love Nature", "group": "Sains & Dokumenter" },
+
+  { "name": "Red Bull TV", "match": "^Red Bull TV", "group": "Olahraga & Hiburan" },
+  { "name": "beIN Sports Xtra", "match": "^beIN Sports Xtra", "group": "Olahraga & Hiburan" },
+  { "name": "Fashion TV", "match": "^Fashion ?TV( \\(|$)", "group": "Olahraga & Hiburan" },
+
+  { "name": "Makkah Live (Quran TV)", "match": "^(Saudi Quran|Al Quran Al Kareem|Makkah)", "group": "Religi Dunia" },
+  { "name": "Sunnah TV (Madinah)", "match": "^(Saudi Sunnah|Al Sunnah|Sunnah TV|Madinah)", "group": "Religi Dunia" }
+ ]
+}

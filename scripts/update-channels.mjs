@@ -2,12 +2,16 @@
 // Jalankan: node scripts/update-channels.mjs
 // Butuh Node 18+ (fetch bawaan). Tanpa library tambahan.
 
-import { writeFile } from 'node:fs/promises';
+import { writeFile, readFile } from 'node:fs/promises';
 
 const SOURCE = process.env.PLAYLIST_URL || 'https://iptv-org.github.io/iptv/countries/id.m3u';
 const TIMEOUT_MS = Number(process.env.TIMEOUT_MS || 10000);
 const CONCURRENCY = Number(process.env.CONCURRENCY || 20);
 const OUT_DIR = process.env.OUT_DIR || '.';
+// Channel luar negeri pilihan: dicari di playlist lengkap iptv-org
+const INTL_LIST = process.env.INTL_LIST || 'international.json';
+const INTL_SOURCE = process.env.INTL_SOURCE || 'https://iptv-org.github.io/iptv/index.m3u';
+const INTL_MAX_CANDIDATES = 5; // stream yang dites per channel
 // Origin palsu untuk memancing header CORS dari server stream
 const ORIGIN = process.env.CHECK_ORIGIN || 'https://example.github.io';
 
@@ -110,6 +114,9 @@ async function main() {
 
   if (!channels.length) throw new Error('Semua channel gagal dites — kemungkinan masalah jaringan, channels.json lama dibiarkan');
 
+  const intl = await international(dead);
+  channels.push(...intl.channels);
+
   const playable = channels.filter(c => c.playable).length;
   const data = {
     updated: new Date().toISOString(),
@@ -117,12 +124,84 @@ async function main() {
     total: unique.length,
     alive: channels.length,
     playable,
+    international: intl.report,
     channels,
   };
   await writeFile(`${OUT_DIR}/channels.json`, JSON.stringify(data, null, 1) + '\n');
   await writeFile(`${OUT_DIR}/dead-links.json`, JSON.stringify({ updated: data.updated, count: dead.length, dead }, null, 1) + '\n');
 
   console.log(`Selesai: ${channels.length} hidup (${playable} bisa diputar di browser), ${dead.length} mati.`);
+}
+
+// Cari tiap channel pilihan di playlist lengkap, tes beberapa stream, pakai yang terbaik
+async function international(dead) {
+  const empty = { channels: [], report: null };
+  let list;
+  try {
+    list = JSON.parse(await readFile(INTL_LIST, 'utf8')).channels || [];
+  } catch {
+    console.log(`(${INTL_LIST} tidak ada — channel internasional dilewati)`);
+    return empty;
+  }
+  if (!list.length) return empty;
+
+  console.log(`\nChannel internasional: ambil ${INTL_SOURCE}`);
+  let all;
+  try {
+    const res = await fetch(INTL_SOURCE);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    all = parseM3U(await res.text());
+  } catch (e) {
+    console.log('  Gagal ambil playlist internasional (' + e.message + ') — dilewati');
+    return empty;
+  }
+
+  // Kumpulkan kandidat per channel. Yang [Geo-blocked] / [Not 24/7] ditaruh paling belakang.
+  const penalty = n => (/geo-blocked/i.test(n) ? 2 : 0) + (/not 24\/7/i.test(n) ? 1 : 0);
+  const jobs = [];
+  const picks = list.map((item, idx) => {
+    let re;
+    try { re = new RegExp(item.match || '^' + item.name, 'i'); } catch { re = null; }
+    const seen = new Set();
+    const cands = re ? all
+      .filter(c => re.test(c.name) && !seen.has(c.url) && seen.add(c.url))
+      .sort((a, b) => penalty(a.name) - penalty(b.name))
+      .slice(0, INTL_MAX_CANDIDATES) : [];
+    cands.forEach(c => jobs.push({ idx, c }));
+    return { item, cands };
+  });
+  console.log(`  ${list.length} channel pilihan, ${jobs.length} stream kandidat. Mulai tes…`);
+  const results = await pool(jobs, CONCURRENCY, j => check(j.c));
+
+  const channels = [], missing = [], deadPicks = [];
+  picks.forEach(({ item, cands }, idx) => {
+    if (!cands.length) { missing.push(item.name); return; }
+    const tested = jobs.map((j, k) => ({ ...j, r: results[k] })).filter(j => j.idx === idx);
+    const score = t => {
+      if (!t.r.alive) return -1;
+      const https = t.c.url.startsWith('https:');
+      const playable = https && t.r.cors && !(t.c.userAgent || t.c.referrer);
+      return (playable ? 10 : 0) + (https ? 2 : 0) - penalty(t.c.name);
+    };
+    const best = tested.slice().sort((a, b) => score(b) - score(a))[0];
+    if (!best || score(best) < 0) {
+      deadPicks.push(item.name);
+      dead.push({ name: item.name, url: cands[0].url, reason: 'internasional: semua stream gagal (' + (best?.r.reason || '-') + ')' });
+      return;
+    }
+    const https = best.c.url.startsWith('https:');
+    channels.push({
+      name: item.name, id: 'intl:' + (best.c.id || item.name), logo: best.c.logo,
+      groups: ['Internasional', item.group || 'Lainnya'], url: best.c.url,
+      https, cors: best.r.cors, playable: https && best.r.cors && !(best.c.userAgent || best.c.referrer),
+    });
+  });
+
+  const ok = channels.filter(c => c.playable).length;
+  console.log(`  Internasional: ${channels.length}/${list.length} hidup (${ok} bisa diputar di browser).`);
+  if (missing.length) console.log('  Tidak ditemukan di playlist: ' + missing.join(', '));
+  if (deadPicks.length) console.log('  Semua stream mati: ' + deadPicks.join(', '));
+  return { channels, report: { picked: list.length, alive: channels.length, playable: ok, missing, dead: deadPicks } };
 }
 
 main().catch(e => { console.error('ERROR:', e.message); process.exit(1); });
