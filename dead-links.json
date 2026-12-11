@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T05:01:53.248Z",
- "count": 71,
+ "updated": "2026-12-11T06:35:52.566Z",
+ "count": 78,
  "dead": [
   {
    "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -16,6 +16,11 @@
    "name": "Al-Bahjah TV (1080p)",
    "url": "http://202.150.161.117:8000/play/AlBahjahTV",
    "reason": "timeout"
+  },
+  {
+   "name": "Al-Iman TV (Indonesia) (720p)",
+   "url": "https://tv.aliman.id/aliman/live.m3u8",
+   "reason": "HTTP 404"
   },
   {
    "name": "ANTV (Indonesia) (720p)",
@@ -113,11 +118,6 @@
    "reason": "HTTP 404"
   },
   {
-   "name": "Fajar TV (720p) [Not 24/7]",
-   "url": "http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
    "name": "FTV (Taiwan) (720p) [Not 24/7]",
    "url": "http://seb.sason.top/ptv/ftv.php?id=ms",
    "reason": "ENOTFOUND"
@@ -158,8 +158,18 @@
    "reason": "HTTP 404"
   },
   {
-   "name": "JTV Madura (480p) [Not 24/7]",
-   "url": "http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8",
+   "name": "JTV Kediri (1080p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Kids TV",
+   "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
+   "reason": "HTTP 503"
+  },
+  {
+   "name": "Kilisuci TV",
+   "url": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8",
    "reason": "HTTP 404"
   },
   {
@@ -201,6 +211,11 @@
    "name": "MGSTV (360p) [Not 24/7]",
    "url": "https://mgstv.siar.us/live/mgstv.m3u8",
    "reason": "ENOTFOUND"
+  },
+  {
+   "name": "MQTV (720p) [Not 24/7]",
+   "url": "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8",
+   "reason": "HTTP 404"
   },
   {
    "name": "My Cinema [Geo-blocked]",
@@ -265,7 +280,7 @@
   {
    "name": "Rinjani TV",
    "url": "https://rinjanitv.cloud/hls/tvkabel.m3u8",
-   "reason": "timeout"
+   "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
   },
   {
    "name": "RRI Net (1080p)",
@@ -276,11 +291,6 @@
    "name": "SCTV",
    "url": "http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8",
    "reason": "timeout"
-  },
-  {
-   "name": "Selaparang TV (720p) [Not 24/7]",
-   "url": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
-   "reason": "HTTP 404"
   },
   {
    "name": "Semarang TV (720p)",
@@ -335,7 +345,7 @@
   {
    "name": "VTV (Indonesia) (720p)",
    "url": "https://flv.intechmedia.net/live/ch107.m3u8",
-   "reason": "ECONNRESET"
+   "reason": "HTTP 404"
   },
   {
    "name": "VTV (Indonesia) HD (1080p)",
@@ -351,6 +361,31 @@
    "name": "KBS World",
    "url": "http://31.148.48.15/KBS_World/index.m3u8",
    "reason": "internasional: semua stream gagal (timeout)"
+  },
+  {
+   "name": "YTN",
+   "url": "http://202.60.106.14:8080/214/playlist.m3u8",
+   "reason": "internasional: semua stream gagal (timeout)"
+  },
+  {
+   "name": "TVBS News",
+   "url": "http://seb.sason.top/sc/tvbsxw_fhd.m3u8",
+   "reason": "internasional: semua stream gagal (ENOTFOUND)"
+  },
+  {
+   "name": "Docurama",
+   "url": "https://docurama-plex-ingest.cinedigm.com/playlist.m3u8",
+   "reason": "internasional: semua stream gagal (CERT_HAS_EXPIRED)"
+  },
+  {
+   "name": "Fight Network",
+   "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8",
+   "reason": "internasional: semua stream gagal (ERR_TLS_CERT_ALTNAME_INVALID)"
+  },
+  {
+   "name": "Rakuten TV",
+   "url": "https://0f846627524f4dd2995e93581379db82.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenActionMovies-1/playlist.m3u8",
+   "reason": "internasional: semua stream gagal (HTTP 504)"
   },
   {
    "name": "Sunnah TV (Madinah)",
