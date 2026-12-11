@@ -12,6 +12,9 @@ const OUT_DIR = process.env.OUT_DIR || '.';
 const INTL_LIST = process.env.INTL_LIST || 'international.json';
 const INTL_SOURCE = process.env.INTL_SOURCE || 'https://iptv-org.github.io/iptv/index.m3u';
 const INTL_MAX_CANDIDATES = 5; // stream yang dites per channel
+const INTL_CATEGORY_BASE = process.env.INTL_CATEGORY_BASE || 'https://iptv-org.github.io/iptv/categories/';
+const cleanName = n => n.replace(/\s*\([^)]*\)|\s*\[[^\]]*\]/g, '').trim();
+const escapeRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // Origin palsu untuk memancing header CORS dari server stream
 const ORIGIN = process.env.CHECK_ORIGIN || 'https://example.github.io';
 
@@ -136,9 +139,10 @@ async function main() {
 // Cari tiap channel pilihan di playlist lengkap, tes beberapa stream, pakai yang terbaik
 async function international(dead) {
   const empty = { channels: [], report: null };
-  let list;
+  let list, cfg;
   try {
-    list = JSON.parse(await readFile(INTL_LIST, 'utf8')).channels || [];
+    cfg = JSON.parse(await readFile(INTL_LIST, 'utf8'));
+    list = cfg.channels || [];
   } catch {
     console.log(`(${INTL_LIST} tidak ada — channel internasional dilewati)`);
     return empty;
@@ -161,7 +165,7 @@ async function international(dead) {
   const jobs = [];
   const picks = list.map((item, idx) => {
     let re;
-    try { re = new RegExp(item.match || '^' + item.name, 'i'); } catch { re = null; }
+    try { re = new RegExp(item.match || '^' + escapeRe(item.name), 'i'); } catch { re = null; }
     const seen = new Set();
     const cands = re ? all
       .filter(c => re.test(c.name) && !seen.has(c.url) && seen.add(c.url))
@@ -197,11 +201,56 @@ async function international(dead) {
     });
   });
 
+  // Isi otomatis dari kategori iptv-org kalau jumlahnya belum mencapai target
+  const target = Number(cfg.target || 0);
+  let autoAdded = 0;
+  if (target > channels.length && Array.isArray(cfg.autoFill) && cfg.autoFill.length) {
+    const usedUrls = new Set(jobs.map(j => j.c.url));
+    const usedNames = new Set(channels.map(c => cleanName(c.name).toLowerCase()));
+    picks.forEach(p => p.cands.forEach(c => usedNames.add(cleanName(c.name).toLowerCase())));
+    console.log(`  Isi otomatis: butuh ${target - channels.length} channel lagi dari kategori…`);
+    for (const cat of cfg.autoFill) {
+      if (channels.length >= target) break;
+      const max = Math.min(Number(cat.max || 5), target - channels.length);
+      let catList;
+      try {
+        const res = await fetch(INTL_CATEGORY_BASE + encodeURIComponent(cat.category) + '.m3u');
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        catList = parseM3U(await res.text());
+      } catch (e) {
+        console.log(`    ${cat.category}: gagal diambil (${e.message})`);
+        continue;
+      }
+      const seenHere = new Set();
+      const cands = catList.filter(c => {
+        const key = cleanName(c.name).toLowerCase();
+        const ok = !/\.id(@|$)/i.test(c.id) && penalty(c.name) === 0 && !c.userAgent && !c.referrer &&
+          c.url.startsWith('https:') && !usedUrls.has(c.url) && !usedNames.has(key) && !seenHere.has(key);
+        if (ok) seenHere.add(key);
+        return ok;
+      }).slice(0, max * 4);
+      const res = await pool(cands, CONCURRENCY, check);
+      let added = 0;
+      cands.forEach((c, i) => {
+        if (added >= max || !res[i].alive || !res[i].cors) return;
+        usedUrls.add(c.url); usedNames.add(cleanName(c.name).toLowerCase());
+        channels.push({
+          name: cleanName(c.name) || c.name, id: 'intl:' + (c.id || c.name), logo: c.logo,
+          groups: ['Internasional', cat.group || 'Lainnya'], url: c.url,
+          https: true, cors: true, playable: true, auto: true,
+        });
+        added++;
+      });
+      autoAdded += added;
+      console.log(`    ${cat.category}: +${added}`);
+    }
+  }
+
   const ok = channels.filter(c => c.playable).length;
-  console.log(`  Internasional: ${channels.length}/${list.length} hidup (${ok} bisa diputar di browser).`);
+  console.log(`  Internasional: ${channels.length} channel (${channels.length - autoAdded} dari daftar pilihan, ${autoAdded} isi otomatis), ${ok} bisa diputar di browser.`);
   if (missing.length) console.log('  Tidak ditemukan di playlist: ' + missing.join(', '));
   if (deadPicks.length) console.log('  Semua stream mati: ' + deadPicks.join(', '));
-  return { channels, report: { picked: list.length, alive: channels.length, playable: ok, missing, dead: deadPicks } };
+  return { channels, report: { picked: list.length, target, alive: channels.length, autoAdded, playable: ok, missing, dead: deadPicks } };
 }
 
 main().catch(e => { console.error('ERROR:', e.message); process.exit(1); });

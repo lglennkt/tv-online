@@ -10,7 +10,7 @@ Web player TV online gratis. Daftar channel diambil dari [iptv-org](https://gith
 | `scripts/update-channels.mjs` | Ambil playlist, tes setiap stream, simpan yang hidup |
 | `.github/workflows/update-channels.yml` | Jalankan script tiap hari jam 03:00 WIB |
 | `official-channels.json` | Link ke situs live streaming resmi stasiun TV (dibuka di tab baru) |
-| `international.json` | 30 channel luar negeri pilihan, dicari otomatis di playlist iptv-org |
+| `international.json` | 100 channel luar negeri pilihan + aturan isi otomatis |
 | `channels.json` | Dibuat otomatis: channel yang hidup |
 | `dead-links.json` | Dibuat otomatis: channel yang mati + alasannya |
 
@@ -54,3 +54,8 @@ Edit `international.json` untuk menambah atau menghapus channel. Tiap baris beri
 - `group`: sub-kategori (Berita Dunia, Asia, dan seterusnya)
 
 Setiap hari script mencari maksimal 5 stream yang cocok per channel, mengetes semuanya, lalu memakai yang terbaik. Channel yang tidak ditemukan atau mati semua tercatat di log Actions dan di bagian `international` pada `channels.json`.
+
+### Target dan isi otomatis
+
+- `target`: jumlah channel internasional yang diinginkan (default 100)
+- `autoFill`: kalau channel pilihan yang hidup kurang dari target, sisanya diisi dari kategori iptv-org (`documentary`, `sports`, `music`, `kids`, dan lain-lain). `max` adalah jumlah maksimal per kategori. Hanya channel HTTPS yang bisa diputar di browser dan bukan geo-blocked yang diambil, channel Indonesia dilewati, dan nama yang sudah ada tidak diduplikasi.
