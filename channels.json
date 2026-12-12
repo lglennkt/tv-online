@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-11T10:06:07.159Z",
+ "updated": "2026-12-12T10:30:33.896Z",
  "source": "https://iptv-org.github.io/iptv/countries/id.m3u",
  "total": 177,
- "alive": 209,
- "playable": 161,
+ "alive": 208,
+ "playable": 157,
  "international": {
   "picked": 100,
   "target": 100,
   "alive": 100,
-  "autoAdded": 29,
-  "playable": 91,
+  "autoAdded": 28,
+  "playable": 88,
   "missing": [
    "Newsmax",
    "ABC Australia",
@@ -36,7 +36,6 @@
    "TV5Monde Info",
    "KBS World",
    "YTN",
-   "VTV4",
    "TVBS News",
    "Docurama",
    "Fight Network",
@@ -257,18 +256,6 @@
     "General"
    ],
    "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
-   "name": "Jambi TV",
-   "id": "JambiTV.id@SD",
-   "logo": "https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png",
-   "groups": [
-    "General"
-   ],
-   "url": "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -986,18 +973,6 @@
    "playable": false
   },
   {
-   "name": "Fajar TV (720p) [Not 24/7]",
-   "id": "FajarTV.id@SD",
-   "logo": "https://i.imgur.com/mkuXxRK.png",
-   "groups": [
-    "Religious"
-   ],
-   "url": "http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8",
-   "https": false,
-   "cors": true,
-   "playable": false
-  },
-  {
    "name": "I Am Channel (576p)",
    "id": "IAmChannel.id@SD",
    "logo": "https://i.imgur.com/Gg6OcGT.png",
@@ -1149,6 +1124,18 @@
     "Undefined"
    ],
    "url": "https://pujatv.siar.us/live/pujatv.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Radar Lampung TV (480p)",
+   "id": "RadarLampungTV.id@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/id/4/42/Logo_RadarTV_Lampung.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "https://www.streaming.radartv.co.id/hls/test.m3u8",
    "https": true,
    "cors": true,
    "playable": false
@@ -1723,6 +1710,19 @@
    "playable": false
   },
   {
+   "name": "VTV4",
+   "id": "intl:VTV4.vn@HD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/VTV4_logo_2026.png",
+   "groups": [
+    "Internasional",
+    "Asia"
+   ],
+   "url": "https://dethich.pw/vtv4/index.m3u8",
+   "https": true,
+   "cors": false,
+   "playable": false
+  },
+  {
    "name": "NASA TV",
    "id": "intl:NasaTV.mk@SD",
    "logo": "https://i.imgur.com/9rB4VZy.png",
@@ -1771,8 +1771,8 @@
    ],
    "url": "https://lds-realwild-samsungau.amagi.tv/playlist.m3u8",
    "https": true,
-   "cors": true,
-   "playable": true
+   "cors": false,
+   "playable": false
   },
   {
    "name": "Magellan TV",
@@ -2187,8 +2187,8 @@
    ],
    "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8",
    "https": true,
-   "cors": true,
-   "playable": true
+   "cors": false,
+   "playable": false
   },
   {
    "name": "Makkah Live (Quran TV)",
@@ -2310,20 +2310,6 @@
    "auto": true
   },
   {
-   "name": "Animal Planet Latin America HD",
-   "id": "intl:AnimalPlanetLatinAmerica.us@HD",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-   "groups": [
-    "Internasional",
-    "Sains & Dokumenter"
-   ],
-   "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true,
-   "auto": true
-  },
-  {
    "name": "Asharq Discovery",
    "id": "intl:AsharqDiscovery.sa@SD",
    "logo": "https://i.imgur.com/Czxi7yk.png",
@@ -2394,6 +2380,20 @@
    "auto": true
   },
   {
+   "name": "CCTV-9",
+   "id": "intl:CCTV9.cn@SD",
+   "logo": "https://i.imgur.com/3tivvMm.png",
+   "groups": [
+    "Internasional",
+    "Sains & Dokumenter"
+   ],
+   "url": "https://xykt-fix.github.io/Y77.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true,
+   "auto": true
+  },
+  {
    "name": "Can Tho TV 2",
    "id": "intl:CanThoTV2.vn@SD",
    "logo": "https://i.ibb.co/JjVvkMsf/cantho2-2025.png",
@@ -2422,20 +2422,6 @@
    "auto": true
   },
   {
-   "name": "Discovery Science Latin America",
-   "id": "intl:DiscoveryScienceLatinAmerica.us@SD",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
-   "groups": [
-    "Internasional",
-    "Sains & Dokumenter"
-   ],
-   "url": "https://cdnbarinas.tvzamora.com/dscience/index.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true,
-   "auto": true
-  },
-  {
    "name": "InWonder",
    "id": "intl:InWonder.nl@SD",
    "logo": "https://cdn.uc.assets.prezly.com/f12e798d-6da4-46e1-8ec5-e391d6762659/InWonder_portrait-purple.png",
@@ -2444,6 +2430,20 @@
     "Sains & Dokumenter"
    ],
    "url": "https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true,
+   "auto": true
+  },
+  {
+   "name": "MediBizTV",
+   "id": "intl:MediBizTV.in@SD",
+   "logo": "https://www.medibiztv.com/assets/logo-E76jcvP9.png",
+   "groups": [
+    "Internasional",
+    "Sains & Dokumenter"
+   ],
+   "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
@@ -2668,20 +2668,6 @@
     "Musik"
    ],
    "url": "https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true,
-   "auto": true
-  },
-  {
-   "name": "3ABN Kids",
-   "id": "intl:3ABNKids.us@SD",
-   "logo": "https://i.imgur.com/z3npqO1.png",
-   "groups": [
-    "Internasional",
-    "Anak-anak"
-   ],
-   "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,

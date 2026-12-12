@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:06:07.159Z",
+ "updated": "2026-12-12T10:30:33.896Z",
  "count": 77,
  "dead": [
   {
@@ -108,6 +108,11 @@
    "reason": "HTTP 404"
   },
   {
+   "name": "Fajar TV (720p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
    "name": "FTV (Taiwan) (720p) [Not 24/7]",
    "url": "http://seb.sason.top/ptv/ftv.php?id=ms",
    "reason": "ENOTFOUND"
@@ -136,6 +141,11 @@
    "name": "Jak TV [Geo-blocked]",
    "url": "https://op-group1-swiftservesd-1.dens.tv/s/s123/index2.m3u8",
    "reason": "ENOTFOUND"
+  },
+  {
+   "name": "Jambi TV",
+   "url": "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8",
+   "reason": "ETIMEDOUT"
   },
   {
    "name": "Jogja Istimewa TV (720p)",
@@ -190,7 +200,7 @@
   {
    "name": "MGI TV (720p) [Geo-blocked]",
    "url": "https://tv.rodja.live/tasik/ngrp:mgitv_all/playlist.m3u8",
-   "reason": "UND_ERR_CONNECT_TIMEOUT"
+   "reason": "timeout"
   },
   {
    "name": "MGSTV (360p) [Not 24/7]",
@@ -243,11 +253,6 @@
    "reason": "ERR_TLS_CERT_ALTNAME_INVALID"
   },
   {
-   "name": "Radar Lampung TV (480p)",
-   "url": "https://www.streaming.radartv.co.id/hls/test.m3u8",
-   "reason": "timeout"
-  },
-  {
    "name": "RBTV Jogja (1080p) [Not 24/7]",
    "url": "https://official.rbtvjogja.tv/live/mychannel.m3u8",
    "reason": "HTTP 502"
@@ -265,7 +270,7 @@
   {
    "name": "Rinjani TV",
    "url": "https://rinjanitv.cloud/hls/tvkabel.m3u8",
-   "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
+   "reason": "timeout"
   },
   {
    "name": "RRI Net (1080p)",
@@ -356,11 +361,6 @@
    "name": "YTN",
    "url": "http://202.60.106.14:8080/214/playlist.m3u8",
    "reason": "internasional: semua stream gagal (timeout)"
-  },
-  {
-   "name": "VTV4",
-   "url": "https://dethich.pw/vtv4/index.m3u8",
-   "reason": "internasional: semua stream gagal (HTTP 404)"
   },
   {
    "name": "TVBS News",
