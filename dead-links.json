@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T10:30:33.896Z",
- "count": 77,
+ "updated": "2026-12-13T08:28:51.455Z",
+ "count": 75,
  "dead": [
   {
    "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -25,6 +25,11 @@
   {
    "name": "Astha TV (1080p)",
    "url": "https://hgmtv.com:2020/hls/asthalive/asthalive.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Astro Blitar TV (720p)",
+   "url": "https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8",
    "reason": "HTTP 404"
   },
   {
@@ -120,7 +125,7 @@
   {
    "name": "Galaxy Premium (720p)",
    "url": "https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8",
-   "reason": "timeout"
+   "reason": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "name": "GTV (Indonesia) HD (1080p)",
@@ -161,11 +166,6 @@
    "name": "Kids TV",
    "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
    "reason": "HTTP 503"
-  },
-  {
-   "name": "Kilisuci TV",
-   "url": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8",
-   "reason": "HTTP 404"
   },
   {
    "name": "Kompas TV [Geo-blocked]",
@@ -248,11 +248,6 @@
    "reason": "HTTP 404"
   },
   {
-   "name": "PKTV (480p)",
-   "url": "https://streaming.id18.tunnel.my.id/hls/stream.m3u8",
-   "reason": "ERR_TLS_CERT_ALTNAME_INVALID"
-  },
-  {
    "name": "RBTV Jogja (1080p) [Not 24/7]",
    "url": "https://official.rbtvjogja.tv/live/mychannel.m3u8",
    "reason": "HTTP 502"
@@ -270,7 +265,7 @@
   {
    "name": "Rinjani TV",
    "url": "https://rinjanitv.cloud/hls/tvkabel.m3u8",
-   "reason": "timeout"
+   "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
   },
   {
    "name": "RRI Net (1080p)",
@@ -381,11 +376,6 @@
    "name": "Rakuten TV",
    "url": "https://0f846627524f4dd2995e93581379db82.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenActionMovies-1/playlist.m3u8",
    "reason": "internasional: semua stream gagal (HTTP 504)"
-  },
-  {
-   "name": "Sunnah TV (Madinah)",
-   "url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8",
-   "reason": "internasional: semua stream gagal (HTTP 404)"
   }
  ]
 }
