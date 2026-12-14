@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-13T08:28:51.455Z",
+ "updated": "2026-12-14T08:58:18.918Z",
  "source": "https://iptv-org.github.io/iptv/countries/id.m3u",
  "total": 177,
- "alive": 209,
- "playable": 159,
+ "alive": 201,
+ "playable": 149,
  "international": {
   "picked": 100,
   "target": 100,
   "alive": 100,
   "autoAdded": 27,
-  "playable": 89,
+  "playable": 87,
   "missing": [
    "Newsmax",
    "ABC Australia",
@@ -51,18 +51,6 @@
     "Religious"
    ],
    "url": "https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
-   "name": "Al Wafa Tarim (720p)",
-   "id": "AlWafaTarim.id@SD",
-   "logo": "https://i.ibb.co/3yfMjmf/logo-3.png",
-   "groups": [
-    "Religious"
-   ],
-   "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -200,18 +188,6 @@
    "playable": true
   },
   {
-   "name": "Dhoho TV (720p)",
-   "id": "DhohoTV.id@SD",
-   "logo": "https://i.imgur.com/4Khyyfh.png",
-   "groups": [
-    "General"
-   ],
-   "url": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
    "name": "DMI TV (576i)",
    "id": "DMITV.id@SD",
    "logo": "https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png",
@@ -219,30 +195,6 @@
     "Religious"
    ],
    "url": "https://tvstreamcast.com/tawaftv.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
-   "name": "Duta TV (360p) [Not 24/7]",
-   "id": "DutaTV.id@SD",
-   "logo": "https://i.imgur.com/B4JW54M.png",
-   "groups": [
-    "General"
-   ],
-   "url": "https://dutatv.siar.us/dutatv/live/playlist.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
-   "name": "Ficom Channel (720p)",
-   "id": "FicomChannel.id@SD",
-   "logo": "https://i.imgur.com/KMEf0Cc.png",
-   "groups": [
-    "Entertainment"
-   ],
-   "url": "https://v3.siar.us/ficomchannel/live/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -260,6 +212,18 @@
    "playable": true
   },
   {
+   "name": "Jambi TV",
+   "id": "JambiTV.id@SD",
+   "logo": "https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
    "name": "Jogja TV (720p) [Not 24/7]",
    "id": "JogjaTV.id@SD",
    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/40/Jogjatvnew.png",
@@ -267,18 +231,6 @@
     "General"
    ],
    "url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
-   "name": "Kilisuci TV",
-   "id": "KilisuciTV.id@SD",
-   "logo": "https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png",
-   "groups": [
-    "General"
-   ],
-   "url": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -346,42 +298,6 @@
    "playable": true
   },
   {
-   "name": "Nusantara TV (1080p)",
-   "id": "NusantaraTV.id@SD",
-   "logo": "https://i.imgur.com/viun5hj.png",
-   "groups": [
-    "General"
-   ],
-   "url": "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
-   "name": "Radar Tasikmalaya TV (720p) [Not 24/7]",
-   "id": "RadarTasikmalayaTV.id@SD",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Logo_Radar_Tasikmalaya_TV.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
-   "name": "Rodja TV (720p)",
-   "id": "RodjaTV.id@SD",
-   "logo": "https://i.imgur.com/XwCeHlC.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "https://rodjatv.com/rodjatv/live.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
    "name": "Salira TV (720p)",
    "id": "SaliraTV.id@SD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Salira_TV.png",
@@ -414,18 +330,6 @@
     "Undefined"
    ],
    "url": "https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
-   "name": "TATV (720p) [Not 24/7]",
-   "id": "TATV.id@SD",
-   "logo": "https://i.imgur.com/1f0EC7t.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "https://v2.siar.us/tatv/live.sdp/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -888,6 +792,18 @@
    "playable": true
   },
   {
+   "name": "Astro Blitar TV (720p)",
+   "id": "AstroBlitarTV.id@SD",
+   "logo": "https://i.imgur.com/rORKbGw.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
    "name": "Balikpapan TV (720p)",
    "id": "BalikpapanTV.id@SD",
    "logo": "https://i.imgur.com/P3whqna.png",
@@ -960,14 +876,14 @@
    "playable": false
   },
   {
-   "name": "Efarina TV (720p)",
-   "id": "EfarinaTV.id@SD",
-   "logo": "https://i.imgur.com/iYTimXh.png",
+   "name": "Fajar TV (720p) [Not 24/7]",
+   "id": "FajarTV.id@SD",
+   "logo": "https://i.imgur.com/mkuXxRK.png",
    "groups": [
-    "General"
+    "Religious"
    ],
-   "url": "https://live.efarinatv.com/hls/bgtaufikganteng.m3u8",
-   "https": true,
+   "url": "http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8",
+   "https": false,
    "cors": true,
    "playable": false
   },
@@ -1056,6 +972,18 @@
    "playable": false
   },
   {
+   "name": "JTV Madura (480p) [Not 24/7]",
+   "id": "JTV.id@Madura",
+   "logo": "https://i.imgur.com/mIDWIQk.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
    "name": "JTV Malang (480p)",
    "id": "JTV.id@Malang",
    "logo": "https://i.imgur.com/mIDWIQk.png",
@@ -1076,18 +1004,6 @@
    ],
    "url": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8",
    "https": false,
-   "cors": true,
-   "playable": false
-  },
-  {
-   "name": "Madu TV (1080p) [Not 24/7]",
-   "id": "MaduTV.id@SD",
-   "logo": "https://i.imgur.com/cKpgbgW.png",
-   "groups": [
-    "General"
-   ],
-   "url": "https://re1.siar.us/madutv/hd720/playlist.m3u8",
-   "https": true,
    "cors": true,
    "playable": false
   },
@@ -1128,18 +1044,6 @@
    "playable": false
   },
   {
-   "name": "Puja TV Aceh (1080p) [Not 24/7]",
-   "id": "PujaTVAceh.id@SD",
-   "logo": "https://i.imgur.com/0TqABCL.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "https://pujatv.siar.us/live/pujatv.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": false
-  },
-  {
    "name": "Radar Lampung TV (480p)",
    "id": "RadarLampungTV.id@SD",
    "logo": "https://upload.wikimedia.org/wikipedia/id/4/42/Logo_RadarTV_Lampung.png",
@@ -1147,18 +1051,6 @@
     "Undefined"
    ],
    "url": "https://www.streaming.radartv.co.id/hls/test.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": false
-  },
-  {
-   "name": "RCTV (Indonesia) (720p) [Not 24/7]",
-   "id": "RCTV.id@SD",
-   "logo": "https://i.imgur.com/CyIlt0y.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "https://v10.siar.us/rctv/live/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": false
@@ -1317,6 +1209,18 @@
    ],
    "url": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
    "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Sultra TV (720p) [Not 24/7]",
+   "id": "SultraTV.id@SD",
+   "logo": "https://i.imgur.com/cmpbNJz.png",
+   "groups": [
+    "Undefined"
+   ],
+   "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
+   "https": false,
    "cors": true,
    "playable": false
   },
@@ -1782,8 +1686,8 @@
    ],
    "url": "https://lds-realwild-samsungau.amagi.tv/playlist.m3u8",
    "https": true,
-   "cors": true,
-   "playable": true
+   "cors": false,
+   "playable": false
   },
   {
    "name": "Magellan TV",
@@ -2198,8 +2102,8 @@
    ],
    "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8",
    "https": true,
-   "cors": true,
-   "playable": true
+   "cors": false,
+   "playable": false
   },
   {
    "name": "Makkah Live (Quran TV)",
