@@ -1,15 +1,10 @@
 {
- "updated": "2026-12-17T01:23:09.611Z",
- "count": 80,
+ "updated": "2026-12-17T23:30:04.201Z",
+ "count": 79,
  "dead": [
   {
    "name": "AFBTV Kupang (1080p) [Not 24/7]",
    "url": "https://afbtv.siar.us/live/afbtv.m3u8",
-   "reason": "ENOTFOUND"
-  },
-  {
-   "name": "AKTV (1080p) [Not 24/7]",
-   "url": "https://akativi.siar.us/live/akativi.m3u8",
    "reason": "ENOTFOUND"
   },
   {
@@ -38,6 +33,11 @@
    "reason": "ECONNREFUSED"
   },
   {
+   "name": "Batam TV (480p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
    "name": "BeritaSatu (1080p)",
    "url": "https://xtdslboppkkv-pull.bpmedialive.com/live/beritasatu/abr.m3u8",
    "reason": "ENOTFOUND"
@@ -61,11 +61,6 @@
    "name": "BN Channel (720p)",
    "url": "https://flv.intechmedia.net/live/ch112.m3u8",
    "reason": "HTTP 404"
-  },
-  {
-   "name": "BTV (Indonesia) (1080p)",
-   "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8",
-   "reason": "HTTP 504"
   },
   {
    "name": "Celebes TV [Not 24/7]",
@@ -105,7 +100,7 @@
   {
    "name": "Dhamma TV (720p) [Not 24/7]",
    "url": "https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8",
-   "reason": "timeout"
+   "reason": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "name": "Efarina TV (720p)",
@@ -126,6 +121,11 @@
    "name": "Galaxy Premium (720p)",
    "url": "https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8",
    "reason": "timeout"
+  },
+  {
+   "name": "Garuda TV (1080p)",
+   "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8",
+   "reason": "HTTP 404"
   },
   {
    "name": "GTV (Indonesia) HD (1080p)",
@@ -163,11 +163,6 @@
    "reason": "HTTP 404"
   },
   {
-   "name": "JTV Kediri (1080p) [Not 24/7]",
-   "url": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
    "name": "JTV Madura (480p) [Not 24/7]",
    "url": "http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8",
    "reason": "HTTP 404"
@@ -190,7 +185,7 @@
   {
    "name": "Magna Channel (1080p)",
    "url": "http://202.150.172.59/MagnaChannel/index.m3u8",
-   "reason": "UND_ERR_CONNECT_TIMEOUT"
+   "reason": "timeout"
   },
   {
    "name": "Matrix TV Yogyakarta (720p)",
@@ -210,7 +205,7 @@
   {
    "name": "MGSTV (360p) [Not 24/7]",
    "url": "https://mgstv.siar.us/live/mgstv.m3u8",
-   "reason": "ENOTFOUND"
+   "reason": "HTTP 404"
   },
   {
    "name": "My Cinema [Geo-blocked]",
@@ -265,7 +260,7 @@
   {
    "name": "RBTV Jogja (1080p) [Not 24/7]",
    "url": "https://official.rbtvjogja.tv/live/mychannel.m3u8",
-   "reason": "timeout"
+   "reason": "HTTP 404"
   },
   {
    "name": "RCTI HD (1080p)",
@@ -290,7 +285,7 @@
   {
    "name": "SCTV",
    "url": "http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8",
-   "reason": "timeout"
+   "reason": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "name": "Selaparang TV (720p) [Not 24/7]",
