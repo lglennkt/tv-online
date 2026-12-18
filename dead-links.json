@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T23:30:04.201Z",
- "count": 79,
+ "updated": "2026-12-18T23:30:47.390Z",
+ "count": 81,
  "dead": [
   {
    "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -11,6 +11,11 @@
    "name": "Al-Bahjah TV (1080p)",
    "url": "http://202.150.161.117:8000/play/AlBahjahTV",
    "reason": "timeout"
+  },
+  {
+   "name": "Al-Iman TV (Indonesia) (720p)",
+   "url": "https://tv.aliman.id/aliman/live.m3u8",
+   "reason": "bukan playlist HLS"
   },
   {
    "name": "ANTV (Indonesia) (720p)",
@@ -30,7 +35,7 @@
   {
    "name": "AXN Asia Indonesia (720p)",
    "url": "http://103.165.207.108:8000/play/a00n/index.m3u8",
-   "reason": "ECONNREFUSED"
+   "reason": "timeout"
   },
   {
    "name": "Batam TV (480p) [Not 24/7]",
@@ -235,7 +240,7 @@
   {
    "name": "Nickelodeon Asia Indonesia (720p)",
    "url": "http://103.165.207.108:8000/play/a00v/index.m3u8",
-   "reason": "ECONNREFUSED"
+   "reason": "timeout"
   },
   {
    "name": "Online TV Nusantara (720p) [Not 24/7]",
@@ -283,9 +288,14 @@
    "reason": "HTTP 404"
   },
   {
+   "name": "Sampit TV (720p) [Not 24/7]",
+   "url": "https://sampit-tv.siar.us/live/sampit-tv.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
    "name": "SCTV",
    "url": "http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8",
-   "reason": "UND_ERR_CONNECT_TIMEOUT"
+   "reason": "timeout"
   },
   {
    "name": "Selaparang TV (720p) [Not 24/7]",
@@ -295,7 +305,7 @@
   {
    "name": "Semarang TV (720p)",
    "url": "http://116.254.112.74/hls/cakralive.m3u8",
-   "reason": "timeout"
+   "reason": "EHOSTUNREACH"
   },
   {
    "name": "Simpang5 TV (360p) [Not 24/7]",
@@ -360,7 +370,7 @@
   {
    "name": "VTV (Indonesia) HD (1080p)",
    "url": "http://202.150.172.59/VTVHD/index.m3u8",
-   "reason": "timeout"
+   "reason": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "name": "TV5Monde Info",

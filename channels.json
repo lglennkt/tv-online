@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T23:30:04.201Z",
+ "updated": "2026-12-18T23:30:47.390Z",
  "source": "https://iptv-org.github.io/iptv/countries/id.m3u",
  "total": 177,
- "alive": 205,
- "playable": 160,
+ "alive": 203,
+ "playable": 158,
  "international": {
   "picked": 100,
   "target": 100,
@@ -63,18 +63,6 @@
     "Religious"
    ],
    "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
-   "name": "Al-Iman TV (Indonesia) (720p)",
-   "id": "AlImanTV.id@SD",
-   "logo": "https://i.imgur.com/Qj1EFf1.png",
-   "groups": [
-    "Religious"
-   ],
-   "url": "https://tv.aliman.id/aliman/live.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -402,18 +390,6 @@
     "Lifestyle"
    ],
    "url": "https://live.salira.tv/p/3870/hybrid/play.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
-   "name": "Sampit TV (720p) [Not 24/7]",
-   "id": "SampitTV.id@SD",
-   "logo": "https://i.imgur.com/8cFJa8G.png",
-   "groups": [
-    "General"
-   ],
-   "url": "https://sampit-tv.siar.us/live/sampit-tv.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -1349,13 +1325,13 @@
   },
   {
    "name": "CNA",
-   "id": "intl:CNAInternational.sg@SD",
-   "logo": "https://i.imgur.com/xWglicB.png",
+   "id": "intl:CNA.al@SD",
+   "logo": "https://codeit.al/wp-content/uploads/2020/08/cna.png",
    "groups": [
     "Internasional",
     "Berita Dunia"
    ],
-   "url": "https://freem3u.xyz/api/live/play.m3u8?vid=112",
+   "url": "https://live1.mediadesk.al/cnatvlive.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -1778,16 +1754,16 @@
   },
   {
    "name": "beIN Sports Xtra",
-   "id": "intl:beINSPORTSXTRAenEspanol.us@SD",
-   "logo": "https://i.imgur.com/V562tpO.png",
+   "id": "intl:beINSportsXtra1.qa@SD",
+   "logo": "https://i.imgur.com/O9lTxQA.png",
    "groups": [
     "Internasional",
     "Olahraga"
    ],
-   "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
-   "https": true,
+   "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8",
+   "https": false,
    "cors": true,
-   "playable": true
+   "playable": false
   },
   {
    "name": "Real Madrid TV",
@@ -2124,8 +2100,8 @@
    ],
    "url": "https://moonbug-rokuus.amagi.tv/playlist.m3u8",
    "https": true,
-   "cors": false,
-   "playable": false
+   "cors": true,
+   "playable": true
   },
   {
    "name": "Ryan and Friends",
