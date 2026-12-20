@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T22:56:04.527Z",
+ "updated": "2026-12-20T23:19:05.484Z",
  "source": "https://iptv-org.github.io/iptv/countries/id.m3u",
  "total": 177,
- "alive": 204,
- "playable": 156,
+ "alive": 206,
+ "playable": 158,
  "international": {
   "picked": 100,
   "target": 100,
@@ -63,6 +63,18 @@
     "Religious"
    ],
    "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Al-Iman TV (Indonesia) (720p)",
+   "id": "AlImanTV.id@SD",
+   "logo": "https://i.imgur.com/Qj1EFf1.png",
+   "groups": [
+    "Religious"
+   ],
+   "url": "https://tv.aliman.id/aliman/live.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -378,6 +390,18 @@
     "Lifestyle"
    ],
    "url": "https://live.salira.tv/p/3870/hybrid/play.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Sampit TV (720p) [Not 24/7]",
+   "id": "SampitTV.id@SD",
+   "logo": "https://i.imgur.com/8cFJa8G.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://sampit-tv.siar.us/live/sampit-tv.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -864,6 +888,18 @@
    "playable": true
   },
   {
+   "name": "AKTV (1080p) [Not 24/7]",
+   "id": "AKTV.id@SD",
+   "logo": "https://i.imgur.com/DUY5WXf.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://akativi.siar.us/live/akativi.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": false
+  },
+  {
    "name": "Astro Blitar TV (720p)",
    "id": "AstroBlitarTV.id@SD",
    "logo": "https://i.imgur.com/rORKbGw.png",
@@ -984,6 +1020,18 @@
    "playable": false
   },
   {
+   "name": "JTV Kediri (1080p) [Not 24/7]",
+   "id": "JTV.id@Kediri",
+   "logo": "https://i.imgur.com/mIDWIQk.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
    "name": "JTV Madiun (720p)",
    "id": "JTV.id@Madiun",
    "logo": "https://i.imgur.com/mIDWIQk.png",
@@ -1015,6 +1063,18 @@
     "General"
    ],
    "url": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
+   "name": "Kids TV",
+   "id": "KidsTV.id@SD",
+   "logo": "https://i.imgur.com/B5YiUIP.png",
+   "groups": [
+    "Kids"
+   ],
+   "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
    "https": false,
    "cors": true,
    "playable": false
@@ -1076,30 +1136,6 @@
    ],
    "url": "http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8",
    "https": false,
-   "cors": true,
-   "playable": false
-  },
-  {
-   "name": "Puja TV Aceh (1080p) [Not 24/7]",
-   "id": "PujaTVAceh.id@SD",
-   "logo": "https://i.imgur.com/0TqABCL.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "https://pujatv.siar.us/live/pujatv.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": false
-  },
-  {
-   "name": "Radar Lampung TV (480p)",
-   "id": "RadarLampungTV.id@SD",
-   "logo": "https://upload.wikimedia.org/wikipedia/id/4/42/Logo_RadarTV_Lampung.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "https://www.streaming.radartv.co.id/hls/test.m3u8",
-   "https": true,
    "cors": true,
    "playable": false
   },
@@ -1245,18 +1281,6 @@
    ],
    "url": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
    "https": true,
-   "cors": true,
-   "playable": false
-  },
-  {
-   "name": "Sultra TV (720p) [Not 24/7]",
-   "id": "SultraTV.id@SD",
-   "logo": "https://i.imgur.com/cmpbNJz.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
-   "https": false,
    "cors": true,
    "playable": false
   },
@@ -2105,7 +2129,7 @@
   {
    "name": "Moonbug Kids",
    "id": "intl:MoonbugKids.uk@SD",
-   "logo": "https://i.imgur.com/vZHtxQb.png",
+   "logo": "https://i.imgur.com/auecTS3.png",
    "groups": [
     "Internasional",
     "Anak-anak"

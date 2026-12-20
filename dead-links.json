@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T22:56:04.527Z",
- "count": 80,
+ "updated": "2026-12-20T23:19:05.484Z",
+ "count": 78,
  "dead": [
   {
    "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -8,19 +8,9 @@
    "reason": "ENOTFOUND"
   },
   {
-   "name": "AKTV (1080p) [Not 24/7]",
-   "url": "https://akativi.siar.us/live/akativi.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
    "name": "Al-Bahjah TV (1080p)",
    "url": "http://202.150.161.117:8000/play/AlBahjahTV",
    "reason": "timeout"
-  },
-  {
-   "name": "Al-Iman TV (Indonesia) (720p)",
-   "url": "https://tv.aliman.id/aliman/live.m3u8",
-   "reason": "bukan playlist HLS"
   },
   {
    "name": "ANTV (Indonesia) (720p)",
@@ -178,19 +168,9 @@
    "reason": "HTTP 404"
   },
   {
-   "name": "JTV Kediri (1080p) [Not 24/7]",
-   "url": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
    "name": "JTV Madura (480p) [Not 24/7]",
    "url": "http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8",
    "reason": "HTTP 404"
-  },
-  {
-   "name": "Kids TV",
-   "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
-   "reason": "HTTP 503"
   },
   {
    "name": "Kompas TV [Geo-blocked]",
@@ -263,6 +243,16 @@
    "reason": "HTTP 404"
   },
   {
+   "name": "Puja TV Aceh (1080p) [Not 24/7]",
+   "url": "https://pujatv.siar.us/live/pujatv.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Radar Lampung TV (480p)",
+   "url": "https://www.streaming.radartv.co.id/hls/test.m3u8",
+   "reason": "timeout"
+  },
+  {
    "name": "RBTV Jogja (1080p) [Not 24/7]",
    "url": "https://official.rbtvjogja.tv/live/mychannel.m3u8",
    "reason": "HTTP 404"
@@ -280,16 +270,11 @@
   {
    "name": "Rinjani TV",
    "url": "https://rinjanitv.cloud/hls/tvkabel.m3u8",
-   "reason": "UND_ERR_CONNECT_TIMEOUT"
+   "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
   },
   {
    "name": "RRI Net (1080p)",
    "url": "https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "Sampit TV (720p) [Not 24/7]",
-   "url": "https://sampit-tv.siar.us/live/sampit-tv.m3u8",
    "reason": "HTTP 404"
   },
   {
@@ -320,6 +305,11 @@
   {
    "name": "STV (Indonesia) (720p) [Not 24/7]",
    "url": "http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Sultra TV (720p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
    "reason": "HTTP 404"
   },
   {
