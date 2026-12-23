@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-22T02:03:16.187Z",
+ "updated": "2026-12-23T00:19:00.600Z",
  "source": "https://iptv-org.github.io/iptv/countries/id.m3u",
  "total": 177,
- "alive": 208,
- "playable": 157,
+ "alive": 204,
+ "playable": 158,
  "international": {
   "picked": 100,
   "target": 100,
   "alive": 100,
-  "autoAdded": 26,
-  "playable": 89,
+  "autoAdded": 27,
+  "playable": 88,
   "missing": [
    "Newsmax",
    "ABC Australia",
@@ -32,6 +32,7 @@
    "Daystar"
   ],
   "dead": [
+   "France 24 English",
    "TV5Monde Info",
    "KBS World",
    "YTN",
@@ -127,7 +128,7 @@
    "playable": true
   },
   {
-   "name": "BRTV (Indonesia) (720p)",
+   "name": "BRTV (720p)",
    "id": "BRTV.id@SD",
    "logo": "https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png",
    "groups": [
@@ -139,7 +140,7 @@
    "playable": true
   },
   {
-   "name": "BTV (Indonesia) (1080p)",
+   "name": "BTV (1080p)",
    "id": "BTV.id@SD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png",
    "groups": [
@@ -247,6 +248,18 @@
    "playable": true
   },
   {
+   "name": "Jambi TV",
+   "id": "JambiTV.id@SD",
+   "logo": "https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png",
+   "groups": [
+    "General"
+   ],
+   "url": "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
    "name": "Kilisuci TV",
    "id": "KilisuciTV.id@SD",
    "logo": "https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png",
@@ -254,6 +267,20 @@
     "General"
    ],
    "url": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true
+  },
+  {
+   "name": "Lingkar TV",
+   "id": "LingkarTV.id@SD",
+   "logo": "https://lingkartv.com/assets/img/logo-square.png",
+   "groups": [
+    "Music",
+    "News",
+    "Religious"
+   ],
+   "url": "https://lingkartv.my.id/hls/lingkartv.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -283,7 +310,7 @@
    "playable": true
   },
   {
-   "name": "Metro TV (Indonesia)",
+   "name": "Metro TV",
    "id": "MetroTV.id@SD",
    "logo": "https://i.imgur.com/QnU70NI.png",
    "groups": [
@@ -897,18 +924,6 @@
    "playable": false
   },
   {
-   "name": "Batam TV (480p) [Not 24/7]",
-   "id": "BatamTV.id@SD",
-   "logo": "https://i.imgur.com/lo7YXnW.png",
-   "groups": [
-    "General"
-   ],
-   "url": "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8",
-   "https": false,
-   "cors": true,
-   "playable": false
-  },
-  {
    "name": "Caruban TV (1080p)",
    "id": "CarubanTV.id@HD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png",
@@ -945,14 +960,14 @@
    "playable": false
   },
   {
-   "name": "Fajar TV (720p) [Not 24/7]",
-   "id": "FajarTV.id@SD",
-   "logo": "https://i.imgur.com/mkuXxRK.png",
+   "name": "Efarina TV (720p)",
+   "id": "EfarinaTV.id@SD",
+   "logo": "https://i.imgur.com/iYTimXh.png",
    "groups": [
-    "Religious"
+    "General"
    ],
-   "url": "http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8",
-   "https": false,
+   "url": "https://live.efarinatv.com/hls/bgtaufikganteng.m3u8",
+   "https": true,
    "cors": true,
    "playable": false
   },
@@ -977,18 +992,6 @@
    ],
    "url": "https://tvstreamcast.com/indonesiana.m3u8",
    "https": true,
-   "cors": true,
-   "playable": false
-  },
-  {
-   "name": "Jawa Pos TV Jakarta (720p)",
-   "id": "JawaPosTV.id@Jakarta",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jawa_Pos_TV_2024.svg/960px-Jawa_Pos_TV_2024.svg.png",
-   "groups": [
-    "General"
-   ],
-   "url": "http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8",
-   "https": false,
    "cors": true,
    "playable": false
   },
@@ -1065,18 +1068,6 @@
    "playable": false
   },
   {
-   "name": "MGSTV (360p) [Not 24/7]",
-   "id": "MGSTV.id@SD",
-   "logo": "https://i.imgur.com/MYU7dsZ.png",
-   "groups": [
-    "General"
-   ],
-   "url": "https://mgstv.siar.us/live/mgstv.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": false
-  },
-  {
    "name": "Music Information Channel (720p)",
    "id": "MusicInformationChannel.id@SD",
    "logo": "https://i.imgur.com/OUPGCWG.png",
@@ -1113,18 +1104,6 @@
    "playable": false
   },
   {
-   "name": "Puja TV Aceh (1080p) [Not 24/7]",
-   "id": "PujaTVAceh.id@SD",
-   "logo": "https://i.imgur.com/0TqABCL.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "https://pujatv.siar.us/live/pujatv.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": false
-  },
-  {
    "name": "Radar Lampung TV (480p)",
    "id": "RadarLampungTV.id@SD",
    "logo": "https://upload.wikimedia.org/wikipedia/id/4/42/Logo_RadarTV_Lampung.png",
@@ -1137,7 +1116,7 @@
    "playable": false
   },
   {
-   "name": "RCTV (Indonesia) (720p) [Not 24/7]",
+   "name": "RCTV (720p) [Not 24/7]",
    "id": "RCTV.id@SD",
    "logo": "https://i.imgur.com/CyIlt0y.png",
    "groups": [
@@ -1192,18 +1171,6 @@
     "Undefined"
    ],
    "url": "https://e.siar.us/live/smtv.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": false
-  },
-  {
-   "name": "Sriwijaya TV (720p) [Not 24/7]",
-   "id": "SriwijayaTV.id@SD",
-   "logo": "https://upload.wikimedia.org/wikipedia/id/7/75/SriwijayaTV_2014.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8",
    "https": true,
    "cors": true,
    "playable": false
@@ -1293,19 +1260,6 @@
    "playable": false
   },
   {
-   "name": "Suara Surabaya Visual Radio (720p)",
-   "id": "SuaraSurabayaVisualRadio.id@Surabaya",
-   "logo": "https://upload.wikimedia.org/wikipedia/id/f/f8/Suara_Surabaya.svg",
-   "groups": [
-    "Interactive",
-    "News"
-   ],
-   "url": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": false
-  },
-  {
    "name": "tvOne HD (720p)",
    "id": "tvOne.id@HD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png",
@@ -1368,19 +1322,6 @@
    "playable": true
   },
   {
-   "name": "France 24 English",
-   "id": "intl:France24.fr@English",
-   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
-   "groups": [
-    "Internasional",
-    "Berita Dunia"
-   ],
-   "url": "https://freem3u.xyz/api/live/play.m3u8?vid=96",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
    "name": "CNA",
    "id": "intl:CNA.al@SD",
    "logo": "https://codeit.al/wp-content/uploads/2020/08/cna.png",
@@ -1395,13 +1336,13 @@
   },
   {
    "name": "NHK World-Japan",
-   "id": "intl:NHKWorldPremium.jp@SD",
-   "logo": "https://i.imgur.com/4ESi2La.png",
+   "id": "intl:NHKWorldJapan.jp@SD",
+   "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png",
    "groups": [
     "Internasional",
     "Berita Dunia"
    ],
-   "url": "https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8",
+   "url": "https://cdn.pishow.tv/ott/live/455/master.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -1551,13 +1492,13 @@
   },
   {
    "name": "Bloomberg Originals",
-   "id": "intl:BloombergOriginals.us@US",
+   "id": "intl:BloombergOriginals.us@SD",
    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png",
    "groups": [
     "Internasional",
     "Berita Dunia"
    ],
-   "url": "https://bloomberg.com/media-manifest/streams/qt.m3u8",
+   "url": "https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -1811,16 +1752,16 @@
   },
   {
    "name": "beIN Sports Xtra",
-   "id": "intl:beINSportsXtra1.qa@SD",
-   "logo": "https://i.imgur.com/O9lTxQA.png",
+   "id": "intl:beINSPORTSXTRAenEspanol.us@SD",
+   "logo": "https://i.imgur.com/V562tpO.png",
    "groups": [
     "Internasional",
     "Olahraga"
    ],
-   "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8",
-   "https": false,
+   "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+   "https": true,
    "cors": true,
-   "playable": false
+   "playable": true
   },
   {
    "name": "Real Madrid TV",
@@ -2079,8 +2020,8 @@
    ],
    "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8",
    "https": true,
-   "cors": true,
-   "playable": true
+   "cors": false,
+   "playable": false
   },
   {
    "name": "Clubbing TV",
@@ -2123,13 +2064,13 @@
   },
   {
    "name": "PBS Kids",
-   "id": "intl:PBSKids.us@SD",
-   "logo": "https://i.imgur.com/fg8c9WK.png",
+   "id": "intl:PBSKidsAlaska.us@SD",
+   "logo": "https://i.imgur.com/ambc9le.png",
    "groups": [
     "Internasional",
     "Anak-anak"
    ],
-   "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
+   "url": "https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -2183,8 +2124,8 @@
    ],
    "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8",
    "https": true,
-   "cors": true,
-   "playable": true
+   "cors": false,
+   "playable": false
   },
   {
    "name": "Blippi",
@@ -2304,20 +2245,6 @@
    "playable": true
   },
   {
-   "name": "Adventure Earth",
-   "id": "intl:AdventureEarth.de@SD",
-   "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png",
-   "groups": [
-    "Internasional",
-    "Sains & Dokumenter"
-   ],
-   "url": "https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true,
-   "auto": true
-  },
-  {
    "name": "Al Arabiya Programs",
    "id": "intl:AlArabiyaPrograms.ae@SD",
    "logo": "https://i.imgur.com/Hoc3cfO.png",
@@ -2332,112 +2259,98 @@
    "auto": true
   },
   {
-   "name": "Asharq Discovery",
-   "id": "intl:AsharqDiscovery.sa@SD",
-   "logo": "https://i.imgur.com/Czxi7yk.png",
+   "name": "NatureTime AU",
+   "id": "intl:NatureTime.ca@AU",
+   "logo": "https://i.imgur.com/72JmyjM.png",
    "groups": [
     "Internasional",
     "Sains & Dokumenter"
    ],
-   "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+   "url": "https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "Asharq Documentary",
-   "id": "intl:AsharqDocumentary.sa@SD",
-   "logo": "https://i.imgur.com/v6VsFEt.png",
+   "name": "wedotv Big Stories",
+   "id": "intl:wedotvBigStories.ch@INT",
+   "logo": "https://i.imgur.com/6uB2U0y.png",
    "groups": [
     "Internasional",
     "Sains & Dokumenter"
    ],
-   "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
+   "url": "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "Atlas",
-   "id": "intl:Atlas.us@SD",
-   "logo": "https://whiplash.cc/assets/img/channels/atlas.png",
+   "name": "China Travel",
+   "id": "intl:ChinaTravel.cn@SD",
+   "logo": "https://i.imgur.com/vSgY3CD.png",
    "groups": [
     "Internasional",
     "Sains & Dokumenter"
    ],
-   "url": "https://cdn.whiplash.cc/whiplash-atlas/index.m3u8",
+   "url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "Autentic History",
-   "id": "intl:AutenticHistory.de@SD",
-   "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png",
+   "name": "Discovering China",
+   "id": "intl:DiscoveringChina.cn@SD",
+   "logo": "https://i.imgur.com/wr2bLaA.png",
    "groups": [
     "Internasional",
     "Sains & Dokumenter"
    ],
-   "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8",
+   "url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "Backstage",
-   "id": "intl:Backstage.us@SD",
-   "logo": "https://i.imgur.com/qcTNvNU.png",
+   "name": "Close-Up China",
+   "id": "intl:CloseUpChina.cn@SD",
+   "logo": "https://i.imgur.com/Erol9gj.png",
    "groups": [
     "Internasional",
     "Sains & Dokumenter"
    ],
-   "url": "https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8",
+   "url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "BritBox Mysteries",
-   "id": "intl:BritBoxMysteries.us@SD",
-   "logo": "https://i.imgur.com/PJdzoLN.png",
+   "name": "Chine Merveille",
+   "id": "intl:ChineMerveille.cn@SD",
+   "logo": "https://i.imgur.com/FlbLRC4.png",
    "groups": [
     "Internasional",
     "Sains & Dokumenter"
    ],
-   "url": "https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8",
+   "url": "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "Can Tho TV 2",
-   "id": "intl:CanThoTV2.vn@SD",
-   "logo": "https://i.ibb.co/JjVvkMsf/cantho2-2025.png",
+   "name": "China en Vivo",
+   "id": "intl:ChinaenVivo.cn@SD",
+   "logo": "https://i.imgur.com/xN3thUv.png",
    "groups": [
     "Internasional",
     "Sains & Dokumenter"
    ],
-   "url": "https://live.canthotv.vn/cs2/live.stream/playlist.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true,
-   "auto": true
-  },
-  {
-   "name": "Cosmos TV",
-   "id": "intl:CosmosTV.py@SD",
-   "logo": "https://i.imgur.com/dAMyExY.jpg",
-   "groups": [
-    "Internasional",
-    "Sains & Dokumenter"
-   ],
-   "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
+   "url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
@@ -2458,210 +2371,252 @@
    "auto": true
   },
   {
-   "name": "MediBizTV",
-   "id": "intl:MediBizTV.in@SD",
-   "logo": "https://www.medibiztv.com/assets/logo-E76jcvP9.png",
+   "name": "Wonder",
+   "id": "intl:Wonder.uk@SD",
+   "logo": "https://i.imgur.com/LquGNbh.png",
    "groups": [
     "Internasional",
     "Sains & Dokumenter"
    ],
-   "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8",
+   "url": "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "5Gold",
-   "id": "intl:5Gold.il@SD",
-   "logo": "https://i.imgur.com/zFLRfXh.png",
+   "name": "Can Tho TV 2",
+   "id": "intl:CanThoTV2.vn@SD",
+   "logo": "https://i.ibb.co/JjVvkMsf/cantho2-2025.png",
+   "groups": [
+    "Internasional",
+    "Sains & Dokumenter"
+   ],
+   "url": "https://live.canthotv.vn/cs2/live.stream/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true,
+   "auto": true
+  },
+  {
+   "name": "UMSA TVU Internacional",
+   "id": "intl:UMSATVUInternacional.bo@HD",
+   "logo": "https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493",
+   "groups": [
+    "Internasional",
+    "Sains & Dokumenter"
+   ],
+   "url": "https://edge.enhdtv.com/8026/index.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true,
+   "auto": true
+  },
+  {
+   "name": "TVR Sport",
+   "id": "intl:TVRSport.ro@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
    "groups": [
     "Internasional",
     "Olahraga"
    ],
-   "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8",
+   "url": "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "5Live",
-   "id": "intl:5Live.il@SD",
-   "logo": "https://i.imgur.com/0yr3yvd.png",
+   "name": "Varzesh TV",
+   "id": "intl:VarzeshTV.ir@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png",
    "groups": [
     "Internasional",
     "Olahraga"
    ],
-   "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
+   "url": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "5Max",
-   "id": "intl:5Max.il@SD",
-   "logo": "https://i.postimg.cc/XNmh01pH/5sport-max-il.png",
+   "name": "TyC Sports",
+   "id": "intl:TyCSports.ar@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",
    "groups": [
     "Internasional",
     "Olahraga"
    ],
-   "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8",
+   "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "5Plus",
-   "id": "intl:5Plus.il@SD",
-   "logo": "https://i.imgur.com/L3RA9Lv.png",
+   "name": "FUEL TV",
+   "id": "intl:FUELTV.pt@EMEA",
+   "logo": "https://i.imgur.com/I8mviBy.png",
    "groups": [
     "Internasional",
     "Olahraga"
    ],
-   "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8",
+   "url": "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "5Sport 4K",
-   "id": "intl:5Sport4K.il@SD",
-   "logo": "https://i.imgur.com/Msfhpqd.png",
+   "name": "Red Bull TV ES",
+   "id": "intl:RedBullTV.at@ES",
+   "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
    "groups": [
     "Internasional",
     "Olahraga"
    ],
-   "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8",
+   "url": "https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "5Sport",
-   "id": "intl:5Sport.il@SD",
-   "logo": "https://i.imgur.com/dRVsB89.png",
+   "name": "Red Bull TV UK",
+   "id": "intl:RedBullTV.at@UK",
+   "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
    "groups": [
     "Internasional",
     "Olahraga"
    ],
-   "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
+   "url": "https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "5Stars",
-   "id": "intl:5Stars.il@SD",
-   "logo": "https://i.imgur.com/IQtAKIa.png",
+   "name": "Red Bull TV US",
+   "id": "intl:RedBullTV.at@US",
+   "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
    "groups": [
     "Internasional",
     "Olahraga"
    ],
-   "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8",
+   "url": "https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "30A Golf Kingdom",
-   "id": "intl:30AGolfKingdom.us@SD",
-   "logo": "https://i.imgur.com/Lv53nh4.png",
+   "name": "Cricket Gold",
+   "id": "intl:CricketGold.au@SD",
+   "logo": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png",
    "groups": [
     "Internasional",
     "Olahraga"
    ],
-   "url": "https://30a-tv.com/feeds/vidaa/golf.m3u8",
+   "url": "https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "3ABN Praise Him Music Network",
-   "id": "intl:3ABNPraiseHimMusicNetwork.us@SD",
-   "logo": "https://i.imgur.com/iBcqT8L.png",
+   "name": "TVR Folclor",
+   "id": "intl:TVRFolclor.ro@SD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
    "groups": [
     "Internasional",
     "Musik"
    ],
-   "url": "https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8",
+   "url": "https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "4Kurd",
-   "id": "intl:4Kurd.fr@SD",
-   "logo": "https://www.aparatchi.com/images/chanells-logo/4kurd.svg",
+   "name": "MBC FM",
+   "id": "intl:MBCFM.ae@SD",
+   "logo": "https://i.imgur.com/lF8UxvR.png",
    "groups": [
     "Internasional",
     "Musik"
    ],
-   "url": "https://4kuhls.persiana.live/hls/stream.m3u8",
+   "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "4 Music",
-   "id": "intl:4Music.fr@SD",
-   "logo": "",
+   "name": "AlbKanale Music TV HD",
+   "id": "intl:AlbKanaleMusicTV.al@HD",
+   "logo": "https://i.imgur.com/JdKxscs.png",
    "groups": [
     "Internasional",
     "Musik"
    ],
-   "url": "https://musichls.persiana.live/hls/stream.m3u8",
+   "url": "https://albportal.net/albkanalemusic.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "7 RadioVisione",
-   "id": "intl:7RadioVisione.it@HD",
-   "logo": "https://radio7note.com/img/favicon/android-icon-192x192.png",
+   "name": "Muzangala TV",
+   "id": "intl:MuzangalaTV.ao@SD",
+   "logo": "https://i.imgur.com/fBeaJoS.png",
    "groups": [
     "Internasional",
     "Musik"
    ],
-   "url": "https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8",
+   "url": "https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "7S Music",
-   "id": "intl:7SMusic.in@SD",
-   "logo": "https://i.imgur.com/zDiIhdN.png",
+   "name": "La 100",
+   "id": "intl:La100.ar@SD",
+   "logo": "https://cloudfront-us-east-1.images.arcpublishing.com/radiomitre/CZJMM4BJVRFANO4VGMMYWSTEVE.png",
    "groups": [
     "Internasional",
     "Musik"
    ],
-   "url": "https://cdn.pishow.tv/ott/live/1257/master.m3u8",
+   "url": "https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
    "auto": true
   },
   {
-   "name": "7X Music",
-   "id": "intl:7XMusic.in@SD",
-   "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/7X_Music.png",
+   "name": "Kronehit",
+   "id": "intl:Kronehit.at@SD",
+   "logo": "https://i.imgur.com/dQJQv1X.png",
    "groups": [
     "Internasional",
     "Musik"
    ],
-   "url": "https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8",
+   "url": "https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8",
+   "https": true,
+   "cors": true,
+   "playable": true,
+   "auto": true
+  },
+  {
+   "name": "DG:Radio",
+   "id": "intl:DGRadio.au@HD",
+   "logo": "https://cdn.dg.church/media/objects/tile-dgradio.jpg",
+   "groups": [
+    "Internasional",
+    "Musik"
+   ],
+   "url": "https://mdn.dg.church/683c0cb036885-1/index.m3u8",
    "https": true,
    "cors": true,
    "playable": true,

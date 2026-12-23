@@ -1,46 +1,16 @@
 {
- "updated": "2026-12-22T02:03:16.187Z",
- "count": 76,
+ "updated": "2026-12-23T00:19:00.600Z",
+ "count": 81,
  "dead": [
-  {
-   "name": "AFBTV Kupang (1080p) [Not 24/7]",
-   "url": "https://afbtv.siar.us/live/afbtv.m3u8",
-   "reason": "ENOTFOUND"
-  },
-  {
-   "name": "AKTV (1080p) [Not 24/7]",
-   "url": "https://akativi.siar.us/live/akativi.m3u8",
-   "reason": "ENOTFOUND"
-  },
   {
    "name": "Al-Bahjah TV (1080p)",
    "url": "http://202.150.161.117:8000/play/AlBahjahTV",
    "reason": "timeout"
   },
   {
-   "name": "Al-Iman TV (Indonesia) (720p)",
-   "url": "https://tv.aliman.id/aliman/live.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "ANTV (Indonesia) (720p)",
-   "url": "http://103.58.160.157:8278/720-ANTV/playlist.m3u8",
-   "reason": "HTTP 401"
-  },
-  {
    "name": "Astha TV (1080p)",
    "url": "https://hgmtv.com:2020/hls/asthalive/asthalive.m3u8",
    "reason": "HTTP 404"
-  },
-  {
-   "name": "Atambua TV (720p)",
-   "url": "http://122.248.43.242:1935/ATAMBUATV/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "AXN Asia Indonesia (720p)",
-   "url": "http://103.165.207.108:8000/play/a00n/index.m3u8",
-   "reason": "timeout"
   },
   {
    "name": "BeritaSatu (1080p)",
@@ -63,8 +33,273 @@
    "reason": "ENOTFOUND"
   },
   {
+   "name": "Garuda TV (1080p)",
+   "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "GTV HD (1080p)",
+   "url": "http://202.150.172.59/GTVHD/index.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "Indosiar HD (1080p)",
+   "url": "http://202.150.172.59/Indosiar/index.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "Magna Channel (1080p)",
+   "url": "http://202.150.172.59/MagnaChannel/index.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "MDTV (1080p)",
+   "url": "https://wahyu1ptv.pages.dev/MDTV-HD.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "RCTI HD (1080p)",
+   "url": "http://202.150.172.59/RCTIHD/index.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "RRI Net (1080p)",
+   "url": "https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "TVRI HD (1080p)",
+   "url": "http://202.150.172.59/TVRI/index.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "TVRI Sport (1080p)",
+   "url": "http://202.150.172.59/TVRISport/index.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "VTV HD (1080p)",
+   "url": "http://202.150.172.59/VTVHD/index.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "Al-Iman TV (720p)",
+   "url": "https://tv.aliman.id/aliman/live.m3u8",
+   "reason": "bukan playlist HLS"
+  },
+  {
+   "name": "ANTV (720p)",
+   "url": "http://103.58.160.157:8278/720-ANTV/playlist.m3u8",
+   "reason": "HTTP 401"
+  },
+  {
+   "name": "Atambua TV (720p)",
+   "url": "http://122.248.43.242:1935/ATAMBUATV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
    "name": "BN Channel (720p)",
    "url": "https://flv.intechmedia.net/live/ch112.m3u8",
+   "reason": "ECONNRESET"
+  },
+  {
+   "name": "Galaxy Premium (720p)",
+   "url": "https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "Jawa Pos TV Jakarta (720p)",
+   "url": "http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Jogja Istimewa TV (720p)",
+   "url": "http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "JTV (720p)",
+   "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "KTV (720p)",
+   "url": "https://flv.intechmedia.net/live/ch118.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Matrix TV Yogyakarta (720p)",
+   "url": "https://stream.matrixtv.id/hls/0/stream.m3u8",
+   "reason": "ENOTFOUND"
+  },
+  {
+   "name": "My Kidz (720p)",
+   "url": "https://cdn10jtedge.indihometv.com/atm/DASH/mykids/manifest.mpd",
+   "reason": "HTTP 403"
+  },
+  {
+   "name": "Naajiya TV (720p)",
+   "url": "https://www.naajiyatv.com/live/livestream.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Nabawi TV (720p)",
+   "url": "http://202.150.161.117:8000/play/NabawiTV",
+   "reason": "timeout"
+  },
+  {
+   "name": "Semarang TV (720p)",
+   "url": "http://116.254.112.74/hls/cakralive.m3u8",
+   "reason": "EHOSTUNREACH"
+  },
+  {
+   "name": "Suara Surabaya Visual Radio (720p)",
+   "url": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "TVKU (720p)",
+   "url": "https://tvku.tv/hlsstream/hls/live.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "VTV (720p)",
+   "url": "https://flv.intechmedia.net/live/ch107.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "AXN Asia Indonesia (720p)",
+   "url": "http://103.165.207.108:8000/play/a00n/index.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "Nickelodeon Asia Indonesia (720p)",
+   "url": "http://103.165.207.108:8000/play/a00v/index.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "Davika TV (480p)",
+   "url": "https://5bf7b725107e5.streamlock.net/davika/davika/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Tegar TV Lampung (480p)",
+   "url": "http://wms.klikhost.com:1935/tegartv/tegartv/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Kids TV",
+   "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
+   "reason": "HTTP 503"
+  },
+  {
+   "name": "Rinjani TV",
+   "url": "https://rinjanitv.cloud/hls/tvkabel.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "SCTV",
+   "url": "http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "AFBTV Kupang (1080p) [Not 24/7]",
+   "url": "https://afbtv.siar.us/live/afbtv.m3u8",
+   "reason": "ENOTFOUND"
+  },
+  {
+   "name": "AKTV (1080p) [Not 24/7]",
+   "url": "https://akativi.siar.us/live/akativi.m3u8",
+   "reason": "ENOTFOUND"
+  },
+  {
+   "name": "Puja TV Aceh (1080p) [Not 24/7]",
+   "url": "https://pujatv.siar.us/live/pujatv.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "RBTV Jogja (1080p) [Not 24/7]",
+   "url": "https://official.rbtvjogja.tv/live/mychannel.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Dhamma TV (720p) [Not 24/7]",
+   "url": "https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "Fajar TV (720p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Huma Betang TV (720p) [Not 24/7]",
+   "url": "https://v3.siar.us/humabetangtv/live/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Jogja TV (720p) [Not 24/7]",
+   "url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Online TV Nusantara (720p) [Not 24/7]",
+   "url": "https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Padang TV (720p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Selaparang TV (720p) [Not 24/7]",
+   "url": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Sriwijaya TV (720p) [Not 24/7]",
+   "url": "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "STV (720p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Sultra TV (720p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "TVR Parlemen (720p) [Not 24/7]",
+   "url": "http://103.18.181.69:1935/golive/livestream/playlist.m3u8",
+   "reason": "ECONNREFUSED"
+  },
+  {
+   "name": "FTV (720p) [Not 24/7]",
+   "url": "http://seb.sason.top/ptv/ftv.php?id=ms",
+   "reason": "ENOTFOUND"
+  },
+  {
+   "name": "Batam TV (480p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "JTV Madura (480p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "MGSTV (360p) [Not 24/7]",
+   "url": "https://mgstv.siar.us/live/mgstv.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Simpang5 TV (360p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/SIMPANG5TV/_definst_/myStream/playlist.m3u8",
    "reason": "HTTP 404"
   },
   {
@@ -73,14 +308,19 @@
    "reason": "ENOTFOUND"
   },
   {
-   "name": "Channel Jowo [Geo-blocked]",
-   "url": "https://op-group1-swiftservehd-1.dens.tv/h/h77/index.m3u8",
+   "name": "MGI TV (720p) [Geo-blocked]",
+   "url": "https://tv.rodja.live/tasik/ngrp:mgitv_all/playlist.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "TVRI (480p) [Geo-blocked]",
+   "url": "https://op-group1-swiftservesd-1.dens.tv/s/s11/index.m3u8",
    "reason": "ENOTFOUND"
   },
   {
-   "name": "Davika TV (480p)",
-   "url": "https://5bf7b725107e5.streamlock.net/davika/davika/playlist.m3u8",
-   "reason": "HTTP 404"
+   "name": "Channel Jowo [Geo-blocked]",
+   "url": "https://op-group1-swiftservehd-1.dens.tv/h/h77/index.m3u8",
+   "reason": "ENOTFOUND"
   },
   {
    "name": "Dens Knowledge [Geo-blocked]",
@@ -103,114 +343,14 @@
    "reason": "ENOTFOUND"
   },
   {
-   "name": "Dhamma TV (720p) [Not 24/7]",
-   "url": "https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8",
-   "reason": "timeout"
-  },
-  {
-   "name": "Efarina TV (720p)",
-   "url": "https://live.efarinatv.com/hls/bgtaufikganteng.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "FTV (Taiwan) (720p) [Not 24/7]",
-   "url": "http://seb.sason.top/ptv/ftv.php?id=ms",
-   "reason": "ENOTFOUND"
-  },
-  {
-   "name": "Galaxy Premium (720p)",
-   "url": "https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8",
-   "reason": "timeout"
-  },
-  {
-   "name": "Garuda TV (1080p)",
-   "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "GTV (Indonesia) HD (1080p)",
-   "url": "http://202.150.172.59/GTVHD/index.m3u8",
-   "reason": "timeout"
-  },
-  {
-   "name": "Huma Betang TV (720p) [Not 24/7]",
-   "url": "https://v3.siar.us/humabetangtv/live/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "Indosiar HD (1080p)",
-   "url": "http://202.150.172.59/Indosiar/index.m3u8",
-   "reason": "timeout"
-  },
-  {
    "name": "Jak TV [Geo-blocked]",
    "url": "https://op-group1-swiftservesd-1.dens.tv/s/s123/index2.m3u8",
    "reason": "ENOTFOUND"
   },
   {
-   "name": "Jambi TV",
-   "url": "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8",
-   "reason": "ETIMEDOUT"
-  },
-  {
-   "name": "Jogja Istimewa TV (720p)",
-   "url": "http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8",
-   "reason": "timeout"
-  },
-  {
-   "name": "Jogja TV (720p) [Not 24/7]",
-   "url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "JTV (720p)",
-   "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "JTV Madura (480p) [Not 24/7]",
-   "url": "http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "Kids TV",
-   "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
-   "reason": "HTTP 503"
-  },
-  {
    "name": "Kompas TV [Geo-blocked]",
    "url": "https://op-group1-swiftservehd-1.dens.tv/h/h234/index.m3u8",
    "reason": "ENOTFOUND"
-  },
-  {
-   "name": "KTV (Indonesia) (720p)",
-   "url": "https://flv.intechmedia.net/live/ch118.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "Lingkar TV",
-   "url": "https://lingkartv.my.id/hls/lingkartv.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "Magna Channel (1080p)",
-   "url": "http://202.150.172.59/MagnaChannel/index.m3u8",
-   "reason": "timeout"
-  },
-  {
-   "name": "Matrix TV Yogyakarta (720p)",
-   "url": "https://stream.matrixtv.id/hls/0/stream.m3u8",
-   "reason": "ENOTFOUND"
-  },
-  {
-   "name": "MDTV (1080p)",
-   "url": "https://wahyu1ptv.pages.dev/MDTV-HD.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "MGI TV (720p) [Geo-blocked]",
-   "url": "https://tv.rodja.live/tasik/ngrp:mgitv_all/playlist.m3u8",
-   "reason": "timeout"
   },
   {
    "name": "My Cinema [Geo-blocked]",
@@ -223,129 +363,14 @@
    "reason": "ENOTFOUND"
   },
   {
-   "name": "My Kidz (720p)",
-   "url": "https://cdn10jtedge.indihometv.com/atm/DASH/mykids/manifest.mpd",
-   "reason": "HTTP 403"
-  },
-  {
-   "name": "Naajiya TV (720p)",
-   "url": "https://www.naajiyatv.com/live/livestream.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "Nabawi TV (720p)",
-   "url": "http://202.150.161.117:8000/play/NabawiTV",
-   "reason": "timeout"
-  },
-  {
-   "name": "Nickelodeon Asia Indonesia (720p)",
-   "url": "http://103.165.207.108:8000/play/a00v/index.m3u8",
-   "reason": "timeout"
-  },
-  {
-   "name": "Online TV Nusantara (720p) [Not 24/7]",
-   "url": "https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "Padang TV (720p) [Not 24/7]",
-   "url": "http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "RBTV Jogja (1080p) [Not 24/7]",
-   "url": "https://official.rbtvjogja.tv/live/mychannel.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "RCTI HD (1080p)",
-   "url": "http://202.150.172.59/RCTIHD/index.m3u8",
-   "reason": "timeout"
-  },
-  {
-   "name": "Rinjani TV",
-   "url": "https://rinjanitv.cloud/hls/tvkabel.m3u8",
-   "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
-  },
-  {
-   "name": "RRI Net (1080p)",
-   "url": "https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "SCTV",
-   "url": "http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8",
-   "reason": "timeout"
-  },
-  {
-   "name": "Selaparang TV (720p) [Not 24/7]",
-   "url": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "Semarang TV (720p)",
-   "url": "http://116.254.112.74/hls/cakralive.m3u8",
-   "reason": "timeout"
-  },
-  {
-   "name": "Simpang5 TV (360p) [Not 24/7]",
-   "url": "http://122.248.43.242:1935/SIMPANG5TV/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "STV (Indonesia) (720p) [Not 24/7]",
-   "url": "http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "Sultra TV (720p) [Not 24/7]",
-   "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "Tegar TV Lampung (480p)",
-   "url": "http://wms.klikhost.com:1935/tegartv/tegartv/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "TVKU (720p)",
-   "url": "https://tvku.tv/hlsstream/hls/live.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
    "name": "tvOne [Geo-blocked]",
    "url": "https://op-group1-swiftservehd-1.dens.tv/h/h40/index.m3u8",
    "reason": "ENOTFOUND"
   },
   {
-   "name": "TVR Parlemen (720p) [Not 24/7]",
-   "url": "http://103.18.181.69:1935/golive/livestream/playlist.m3u8",
-   "reason": "ECONNREFUSED"
-  },
-  {
-   "name": "TVRI (480p) [Geo-blocked]",
-   "url": "https://op-group1-swiftservesd-1.dens.tv/s/s11/index.m3u8",
-   "reason": "ENOTFOUND"
-  },
-  {
-   "name": "TVRI HD (1080p)",
-   "url": "http://202.150.172.59/TVRI/index.m3u8",
-   "reason": "timeout"
-  },
-  {
-   "name": "TVRI Sport (1080p)",
-   "url": "http://202.150.172.59/TVRISport/index.m3u8",
-   "reason": "timeout"
-  },
-  {
-   "name": "VTV (Indonesia) (720p)",
-   "url": "https://flv.intechmedia.net/live/ch107.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
-   "name": "VTV (Indonesia) HD (1080p)",
-   "url": "http://202.150.172.59/VTVHD/index.m3u8",
-   "reason": "timeout"
+   "name": "France 24 English",
+   "url": "https://freem3u.xyz/api/live/play.m3u8?vid=96",
+   "reason": "internasional: semua stream gagal (HTTP 502)"
   },
   {
    "name": "TV5Monde Info",
