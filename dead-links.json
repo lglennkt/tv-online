@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T00:01:57.101Z",
- "count": 82,
+ "updated": "2026-12-25T23:51:10.402Z",
+ "count": 85,
  "dead": [
   {
    "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -10,6 +10,11 @@
   {
    "name": "Al-Bahjah TV (1080p)",
    "url": "http://202.150.161.117:8000/play/AlBahjahTV",
+   "reason": "timeout"
+  },
+  {
+   "name": "Al-Iman TV (Indonesia) (720p)",
+   "url": "https://tv.aliman.id/aliman/live.m3u8",
    "reason": "timeout"
   },
   {
@@ -36,6 +41,16 @@
    "name": "AXN Asia Indonesia (720p)",
    "url": "http://103.165.207.108:8000/play/a00n/index.m3u8",
    "reason": "timeout"
+  },
+  {
+   "name": "Balikpapan TV (720p)",
+   "url": "http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
+   "name": "Banjar TV (720p) [Not 24/7]",
+   "url": "https://banjartv.siar.us/banjartv/live/playlist.m3u8",
+   "reason": "HTTP 404"
   },
   {
    "name": "Batam TV (480p) [Not 24/7]",
@@ -76,11 +91,6 @@
    "name": "Channel Jowo [Geo-blocked]",
    "url": "https://op-group1-swiftservehd-1.dens.tv/h/h77/index.m3u8",
    "reason": "ENOTFOUND"
-  },
-  {
-   "name": "DAAI TV",
-   "url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
-   "reason": "HTTP 404"
   },
   {
    "name": "Davika TV (480p)",
@@ -173,14 +183,19 @@
    "reason": "HTTP 404"
   },
   {
+   "name": "JTV Madiun (720p)",
+   "url": "http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
    "name": "JTV Madura (480p) [Not 24/7]",
    "url": "http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8",
    "reason": "HTTP 404"
   },
   {
-   "name": "Kids TV",
-   "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
-   "reason": "HTTP 503"
+   "name": "Kawanua TV (720p)",
+   "url": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
   },
   {
    "name": "Kompas TV [Geo-blocked]",
@@ -211,11 +226,6 @@
    "name": "MGI TV (720p) [Geo-blocked]",
    "url": "https://tv.rodja.live/tasik/ngrp:mgitv_all/playlist.m3u8",
    "reason": "timeout"
-  },
-  {
-   "name": "MGSTV (360p) [Not 24/7]",
-   "url": "https://mgstv.siar.us/live/mgstv.m3u8",
-   "reason": "HTTP 404"
   },
   {
    "name": "My Cinema [Geo-blocked]",
@@ -278,19 +288,24 @@
    "reason": "timeout"
   },
   {
+   "name": "Riau TV (1080p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
    "name": "Rinjani TV",
    "url": "https://rinjanitv.cloud/hls/tvkabel.m3u8",
    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
   },
   {
-   "name": "RRI Net (1080p)",
-   "url": "https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8",
+   "name": "Rodja TV (720p)",
+   "url": "https://rodjatv.com/rodjatv/live.m3u8",
    "reason": "HTTP 404"
   },
   {
-   "name": "Salam TV (720p)",
-   "url": "https://live.salamtelevisi.com/hls/0/stream.m3u8",
-   "reason": "HTTP 530"
+   "name": "RRI Net (1080p)",
+   "url": "https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8",
+   "reason": "HTTP 404"
   },
   {
    "name": "Sampit TV (720p) [Not 24/7]",
@@ -310,7 +325,7 @@
   {
    "name": "Semarang TV (720p)",
    "url": "http://116.254.112.74/hls/cakralive.m3u8",
-   "reason": "timeout"
+   "reason": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "name": "Simpang5 TV (360p) [Not 24/7]",
@@ -405,7 +420,7 @@
   {
    "name": "Fight Network",
    "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8",
-   "reason": "internasional: semua stream gagal (ERR_TLS_CERT_ALTNAME_INVALID)"
+   "reason": "internasional: semua stream gagal (timeout)"
   },
   {
    "name": "Sunnah TV (Madinah)",
