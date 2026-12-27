@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-26T23:31:05.487Z",
- "count": 80,
+ "updated": "2026-12-27T23:39:43.342Z",
+ "count": 85,
  "dead": [
   {
    "name": "AFBTV Kupang (1080p) [Not 24/7]",
    "url": "https://afbtv.siar.us/live/afbtv.m3u8",
    "reason": "ENOTFOUND"
+  },
+  {
+   "name": "AKTV (1080p) [Not 24/7]",
+   "url": "https://akativi.siar.us/live/akativi.m3u8",
+   "reason": "HTTP 404"
   },
   {
    "name": "Al-Bahjah TV (1080p)",
@@ -65,7 +70,7 @@
   {
    "name": "BN Channel (720p)",
    "url": "https://flv.intechmedia.net/live/ch112.m3u8",
-   "reason": "HTTP 404"
+   "reason": "HTTP 502"
   },
   {
    "name": "Celebes TV [Not 24/7]",
@@ -183,6 +188,11 @@
    "reason": "HTTP 404"
   },
   {
+   "name": "Kids TV",
+   "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
+   "reason": "HTTP 503"
+  },
+  {
    "name": "Kompas TV [Geo-blocked]",
    "url": "https://op-group1-swiftservehd-1.dens.tv/h/h234/index.m3u8",
    "reason": "ENOTFOUND"
@@ -190,7 +200,7 @@
   {
    "name": "KTV (Indonesia) (720p)",
    "url": "https://flv.intechmedia.net/live/ch118.m3u8",
-   "reason": "HTTP 404"
+   "reason": "HTTP 502"
   },
   {
    "name": "Magna Channel (1080p)",
@@ -253,9 +263,19 @@
    "reason": "HTTP 404"
   },
   {
+   "name": "Puja TV Aceh (1080p) [Not 24/7]",
+   "url": "https://pujatv.siar.us/live/pujatv.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
    "name": "Radar Lampung TV (480p)",
    "url": "https://www.streaming.radartv.co.id/hls/test.m3u8",
-   "reason": "timeout"
+   "reason": "CERT_HAS_EXPIRED"
+  },
+  {
+   "name": "Radar Tasikmalaya TV (720p) [Not 24/7]",
+   "url": "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8",
+   "reason": "HTTP 404"
   },
   {
    "name": "RBTV Jogja (1080p) [Not 24/7]",
@@ -353,14 +373,9 @@
    "reason": "timeout"
   },
   {
-   "name": "USM TV (1080p)",
-   "url": "https://play.fsa-stream.my.id/hls/siaran.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
    "name": "VTV (Indonesia) (720p)",
    "url": "https://flv.intechmedia.net/live/ch107.m3u8",
-   "reason": "HTTP 404"
+   "reason": "HTTP 502"
   },
   {
    "name": "VTV (Indonesia) HD (1080p)",
@@ -383,19 +398,29 @@
    "reason": "internasional: semua stream gagal (timeout)"
   },
   {
-   "name": "VTV4",
-   "url": "https://dethich.pw/vtv4/index.m3u8",
-   "reason": "internasional: semua stream gagal (HTTP 404)"
-  },
-  {
    "name": "TVBS News",
    "url": "http://seb.sason.top/sc/tvbsxw_fhd.m3u8",
    "reason": "internasional: semua stream gagal (ENOTFOUND)"
   },
   {
+   "name": "beIN Sports Xtra",
+   "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8",
+   "reason": "internasional: semua stream gagal (HTTP 401)"
+  },
+  {
    "name": "Fight Network",
    "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8",
-   "reason": "internasional: semua stream gagal (timeout)"
+   "reason": "internasional: semua stream gagal (HTTP 504)"
+  },
+  {
+   "name": "Moonbug Kids",
+   "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8",
+   "reason": "internasional: semua stream gagal (HTTP 401)"
+  },
+  {
+   "name": "Blippi",
+   "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8",
+   "reason": "internasional: semua stream gagal (HTTP 401)"
   },
   {
    "name": "Sunnah TV (Madinah)",
