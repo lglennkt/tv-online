@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T02:53:18.912Z",
- "count": 81,
+ "updated": "2026-12-30T01:18:04.194Z",
+ "count": 93,
  "dead": [
   {
    "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30,12 +30,17 @@
   {
    "name": "Atambua TV (720p)",
    "url": "http://122.248.43.242:1935/ATAMBUATV/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
+   "reason": "timeout"
   },
   {
    "name": "Balikpapan TV (720p)",
    "url": "http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
+   "reason": "timeout"
+  },
+  {
+   "name": "Batam TV (480p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8",
+   "reason": "timeout"
   },
   {
    "name": "BeritaSatu (1080p)",
@@ -60,7 +65,7 @@
   {
    "name": "BN Channel (720p)",
    "url": "https://flv.intechmedia.net/live/ch112.m3u8",
-   "reason": "HTTP 404"
+   "reason": "ECONNRESET"
   },
   {
    "name": "Celebes TV [Not 24/7]",
@@ -118,6 +123,11 @@
    "reason": "HTTP 404"
   },
   {
+   "name": "Fajar TV (720p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8",
+   "reason": "timeout"
+  },
+  {
    "name": "FTV (Taiwan) (720p) [Not 24/7]",
    "url": "http://seb.sason.top/ptv/ftv.php?id=ms",
    "reason": "ENOTFOUND"
@@ -143,6 +153,11 @@
    "reason": "HTTP 404"
   },
   {
+   "name": "I Am Channel (576p)",
+   "url": "https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
    "name": "Indosiar HD (1080p)",
    "url": "http://202.150.172.59/Indosiar/index.m3u8",
    "reason": "timeout"
@@ -153,34 +168,49 @@
    "reason": "ENOTFOUND"
   },
   {
+   "name": "Jawa Pos TV Jakarta (720p)",
+   "url": "http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8",
+   "reason": "timeout"
+  },
+  {
    "name": "Jogja Istimewa TV (720p)",
    "url": "http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8",
-   "reason": "UND_ERR_CONNECT_TIMEOUT"
+   "reason": "timeout"
+  },
+  {
+   "name": "Jogja TV (720p) [Not 24/7]",
+   "url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+   "reason": "HTTP 404"
   },
   {
    "name": "JTV (720p)",
    "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
+   "reason": "timeout"
   },
   {
    "name": "JTV Kediri (1080p) [Not 24/7]",
    "url": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
+   "reason": "timeout"
   },
   {
    "name": "JTV Madiun (720p)",
    "url": "http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
+   "reason": "timeout"
   },
   {
    "name": "JTV Madura (480p) [Not 24/7]",
    "url": "http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
+   "reason": "timeout"
   },
   {
    "name": "JTV Malang (480p)",
    "url": "http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
+   "reason": "timeout"
+  },
+  {
+   "name": "Kawanua TV (720p)",
+   "url": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8",
+   "reason": "timeout"
   },
   {
    "name": "Kids TV",
@@ -223,6 +253,11 @@
    "reason": "timeout"
   },
   {
+   "name": "MGSTV (360p) [Not 24/7]",
+   "url": "https://mgstv.siar.us/live/mgstv.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
    "name": "My Cinema [Geo-blocked]",
    "url": "https://op-group1-swiftservehd-1.dens.tv/h/h192/index.m3u8",
    "reason": "ENOTFOUND"
@@ -250,7 +285,7 @@
   {
    "name": "Nickelodeon Asia Indonesia (720p)",
    "url": "http://103.165.207.108:8000/play/a00v/index.m3u8",
-   "reason": "UND_ERR_CONNECT_TIMEOUT"
+   "reason": "timeout"
   },
   {
    "name": "Online TV Nusantara (720p) [Not 24/7]",
@@ -260,6 +295,16 @@
   {
    "name": "Padang TV (720p) [Not 24/7]",
    "url": "http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "PONTV (720p)",
+   "url": "http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "Puja TV Aceh (1080p) [Not 24/7]",
+   "url": "https://pujatv.siar.us/live/pujatv.m3u8",
    "reason": "HTTP 404"
   },
   {
@@ -275,6 +320,11 @@
   {
    "name": "RCTI HD (1080p)",
    "url": "http://202.150.172.59/RCTIHD/index.m3u8",
+   "reason": "timeout"
+  },
+  {
+   "name": "Riau TV (1080p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8",
    "reason": "timeout"
   },
   {
@@ -300,7 +350,7 @@
   {
    "name": "Selaparang TV (720p) [Not 24/7]",
    "url": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
-   "reason": "ENOTFOUND"
+   "reason": "HTTP 404"
   },
   {
    "name": "Semarang TV (720p)",
@@ -310,17 +360,17 @@
   {
    "name": "Simpang5 TV (360p) [Not 24/7]",
    "url": "http://122.248.43.242:1935/SIMPANG5TV/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
+   "reason": "timeout"
   },
   {
    "name": "STV (Indonesia) (720p) [Not 24/7]",
    "url": "http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
+   "reason": "timeout"
   },
   {
    "name": "Sultra TV (720p) [Not 24/7]",
    "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
+   "reason": "timeout"
   },
   {
    "name": "Tegar TV Lampung (480p)",
@@ -383,6 +433,11 @@
    "reason": "internasional: semua stream gagal (HTTP 401)"
   },
   {
+   "name": "ABC Australia",
+   "url": "https://tinyurl.com/ABCAPAC",
+   "reason": "internasional: semua stream gagal (bukan playlist HLS)"
+  },
+  {
    "name": "KBS World",
    "url": "http://31.148.48.15/KBS_World/index.m3u8",
    "reason": "internasional: semua stream gagal (timeout)"
@@ -391,6 +446,11 @@
    "name": "YTN",
    "url": "http://202.60.106.14:8080/214/playlist.m3u8",
    "reason": "internasional: semua stream gagal (timeout)"
+  },
+  {
+   "name": "VTV4",
+   "url": "https://dethich.pw/vtv4/index.m3u8",
+   "reason": "internasional: semua stream gagal (HTTP 404)"
   },
   {
    "name": "TVBS News",
