@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T01:20:39.388Z",
- "count": 81,
+ "updated": "2027-01-02T01:10:12.050Z",
+ "count": 83,
  "dead": [
   {
    "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -28,11 +28,6 @@
    "reason": "HTTP 404"
   },
   {
-   "name": "Batam TV (480p) [Not 24/7]",
-   "url": "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8",
-   "reason": "HTTP 404"
-  },
-  {
    "name": "BeritaSatu (1080p)",
    "url": "https://xtdslboppkkv-pull.bpmedialive.com/live/beritasatu/abr.m3u8",
    "reason": "ENOTFOUND"
@@ -55,7 +50,7 @@
   {
    "name": "BN Channel (720p)",
    "url": "https://flv.intechmedia.net/live/ch112.m3u8",
-   "reason": "HTTP 404"
+   "reason": "HTTP 502"
   },
   {
    "name": "BRTV (Indonesia) (720p)",
@@ -163,6 +158,11 @@
    "reason": "ENOTFOUND"
   },
   {
+   "name": "Jambi TV",
+   "url": "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8",
+   "reason": "ETIMEDOUT"
+  },
+  {
    "name": "Jogja Istimewa TV (720p)",
    "url": "http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8",
    "reason": "timeout"
@@ -170,7 +170,7 @@
   {
    "name": "Jogja TV (720p) [Not 24/7]",
    "url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
-   "reason": "HTTP 404"
+   "reason": "timeout"
   },
   {
    "name": "JTV (720p)",
@@ -200,7 +200,7 @@
   {
    "name": "KTV (Indonesia) (720p)",
    "url": "https://flv.intechmedia.net/live/ch118.m3u8",
-   "reason": "HTTP 404"
+   "reason": "HTTP 502"
   },
   {
    "name": "Madani TV (720p)",
@@ -226,6 +226,11 @@
    "name": "MGI TV (720p) [Geo-blocked]",
    "url": "https://tv.rodja.live/tasik/ngrp:mgitv_all/playlist.m3u8",
    "reason": "timeout"
+  },
+  {
+   "name": "MGSTV (360p) [Not 24/7]",
+   "url": "https://mgstv.siar.us/live/mgstv.m3u8",
+   "reason": "HTTP 404"
   },
   {
    "name": "My Cinema [Geo-blocked]",
@@ -323,6 +328,11 @@
    "reason": "HTTP 404"
   },
   {
+   "name": "Sultra TV (720p) [Not 24/7]",
+   "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
+   "reason": "HTTP 404"
+  },
+  {
    "name": "Tegar TV Lampung (480p)",
    "url": "http://wms.klikhost.com:1935/tegartv/tegartv/playlist.m3u8",
    "reason": "HTTP 404"
@@ -370,7 +380,7 @@
   {
    "name": "VTV (Indonesia) (720p)",
    "url": "https://flv.intechmedia.net/live/ch107.m3u8",
-   "reason": "HTTP 404"
+   "reason": "HTTP 502"
   },
   {
    "name": "VTV (Indonesia) HD (1080p)",

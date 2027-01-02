@@ -1,15 +1,15 @@
 {
- "updated": "2027-01-01T01:20:39.388Z",
+ "updated": "2027-01-02T01:10:12.050Z",
  "source": "https://iptv-org.github.io/iptv/countries/id.m3u",
  "total": 176,
- "alive": 201,
- "playable": 155,
+ "alive": 199,
+ "playable": 153,
  "international": {
   "picked": 100,
   "target": 100,
   "alive": 100,
   "autoAdded": 26,
-  "playable": 90,
+  "playable": 89,
   "missing": [
    "Newsmax",
    "Al Arabiya",
@@ -230,18 +230,6 @@
     "Entertainment"
    ],
    "url": "https://v3.siar.us/ficomchannel/live/playlist.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": true
-  },
-  {
-   "name": "Jambi TV",
-   "id": "JambiTV.id@SD",
-   "logo": "https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png",
-   "groups": [
-    "General"
-   ],
-   "url": "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8",
    "https": true,
    "cors": true,
    "playable": true
@@ -875,6 +863,18 @@
    "playable": false
   },
   {
+   "name": "Batam TV (480p) [Not 24/7]",
+   "id": "BatamTV.id@SD",
+   "logo": "https://i.imgur.com/lo7YXnW.png",
+   "groups": [
+    "General"
+   ],
+   "url": "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8",
+   "https": false,
+   "cors": true,
+   "playable": false
+  },
+  {
    "name": "Caruban TV (1080p)",
    "id": "CarubanTV.id@HD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png",
@@ -978,18 +978,6 @@
     "General"
    ],
    "url": "https://re1.siar.us/madutv/hd720/playlist.m3u8",
-   "https": true,
-   "cors": true,
-   "playable": false
-  },
-  {
-   "name": "MGSTV (360p) [Not 24/7]",
-   "id": "MGSTV.id@SD",
-   "logo": "https://i.imgur.com/MYU7dsZ.png",
-   "groups": [
-    "General"
-   ],
-   "url": "https://mgstv.siar.us/live/mgstv.m3u8",
    "https": true,
    "cors": true,
    "playable": false
@@ -1212,18 +1200,6 @@
    "playable": false
   },
   {
-   "name": "Sultra TV (720p) [Not 24/7]",
-   "id": "SultraTV.id@SD",
-   "logo": "https://i.imgur.com/cmpbNJz.png",
-   "groups": [
-    "Undefined"
-   ],
-   "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
-   "https": false,
-   "cors": true,
-   "playable": false
-  },
-  {
    "name": "tvOne HD (720p)",
    "id": "tvOne.id@HD",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png",
@@ -1288,7 +1264,7 @@
   {
    "name": "France 24 English",
    "id": "intl:France24.fr@English",
-   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
+   "logo": "https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540",
    "groups": [
     "Internasional",
     "Berita Dunia"
@@ -1418,7 +1394,7 @@
   {
    "name": "Bloomberg",
    "id": "intl:BloombergTV.us@Plus",
-   "logo": "https://i.imgur.com/OuogLHx.png",
+   "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_TV.png",
    "groups": [
     "Internasional",
     "Berita Dunia"
@@ -2114,8 +2090,8 @@
    ],
    "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8",
    "https": true,
-   "cors": true,
-   "playable": true
+   "cors": false,
+   "playable": false
   },
   {
    "name": "Makkah Live (Quran TV)",
@@ -2320,14 +2296,14 @@
    "auto": true
   },
   {
-   "name": "BBC Earth US",
-   "id": "intl:BBCEarth.uk@US",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+   "name": "BritBox Mysteries",
+   "id": "intl:BritBoxMysteries.us@SD",
+   "logo": "https://i.imgur.com/PJdzoLN.png",
    "groups": [
     "Internasional",
     "Sains & Dokumenter"
    ],
-   "url": "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8",
+   "url": "https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8",
    "https": true,
    "cors": true,
    "playable": true,
